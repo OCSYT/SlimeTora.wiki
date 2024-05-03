@@ -1,0 +1,5 @@
+- [Getting started](Getting-Started.md)
+- [FAQ (Frequently Asked Questions)](FAQ.md)
+- [Settings](Settings.md)
+- [Troubleshooting](Troubleshooting.md)
+- [Development](Development.md)
