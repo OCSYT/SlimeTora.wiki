@@ -32,6 +32,8 @@ Make sure you have disabled the knees in SlimeVR's settings, under `SteamVR Trac
 
 Make sure you've done the `Body proportions calibration` correctly, either manually or automatically, and also make sure you have done `Automatic mounting calibration`, **NOT** manual. You can also change settings in the game you are running (e.g. VRChat's IK settings like `Legacy calibration`) or change the positions of the trackers physically.
 
+The SlimeVR documentation site also has a list of recommended settings to use for `VRChat`: https://docs.slimevr.dev/tools/vrchat-config.html
+
 ## I'm still experiencing a ton of drift with SlimeTora!
 
 SlimeTora and SlimeVR server doesn't magically fix drift, and nothing will ever permanently fix drift due to the nature of IMU trackers. You can reduce the amount of times you have to recalibrate through some of these ways:
