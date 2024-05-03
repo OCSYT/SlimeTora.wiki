@@ -2,7 +2,7 @@
 
 - A PC and VR headset capable of running/streaming SteamVR (Windows/Linux)
   - Optionally, you can instead use OSC in SlimeVR to forward the data to a standalone HMD like Quest.
-- A supported set of HaritoraX trackers (see [this](FAQ.md#what-devices-are-supported))
+- A supported set of HaritoraX trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ#what-devices-are-supported))
 - Latest version of [SlimeTora](https://github.com/OCSYT/SlimeTora/releases) tab
 - Latest version of [SlimeVR server](https://github.com/SlimeVR/SlimeVR-Server/releases)
 
@@ -16,7 +16,7 @@
   - Usually, this is the first four (consecutive) available ports. `COM1`/`COM2` are usually already used by other devices, so the ports are likely `COM3`, `COM4`, `COM5` (and `COM6` for GX2)
   - Check `Device Manager` to see what ports are being used by the trackers as `USB Serial Device`s
     ![Image of Device Manager under the ports category](https://raw.githubusercontent.com/OCSYT/SlimeTora/main/docs/comports.png)
-- Change the other global settings to your liking (see [this](Settings.md#global-settings))
+- Change the other global settings to your liking (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings#global-settings))
 - Continue to `SlimeVR setup`
 
 ## SlimeVR setup
@@ -36,4 +36,4 @@
 
 > Note that SlimeVR's resets differ to HaritoraConfigurator's and has three different resets (yaw/full/mounting) which are used for different reasons. Check the [SlimeVR documentation](https://docs.slimevr.dev/index.html) for more information.
 
-If you experience any issues, make sure to check out the [troubleshooting](Troubleshooting.md) wiki page.
+If you experience any issues, make sure to check out the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting) wiki page.

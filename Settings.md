@@ -38,7 +38,7 @@ These are explanations of settings that are new with SlimeTora:
   - Both `Bluetooth` and `GX(6/2)` connection modes can be enabled at the same time, if using elbows for example.
 - COM ports (GX) - (available COM ports)
   - Select the COM ports the program will listen to for tracker data.
-  - By default, you can select up to 4 (can be overriden with `Bypass port limit`) COM ports to listen to (see [this](Getting-Started.md#slimetora-setup) to see which ones to select).
+  - By default, you can select up to 4 (can be overriden with `Bypass port limit`) COM ports to listen to (see [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started#slimetora-setup) to see which ones to select).
   - The GX6 uses 3 COM ports (two trackers per port) while the GX2 uses 1.
 - Tracker visualization FPS - (integer input)
   - Changes the FPS limit on the tracker visualizations.

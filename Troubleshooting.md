@@ -3,7 +3,7 @@ Currently WIP, more info will be added soon!
 ## General checklist
 
 - Are you on the latest version of SlimeTora or SlimeVR server?
-- Are you using a supported set of HaritoraX trackers? (see [this](FAQ.md))
+- Are you using a supported set of HaritoraX trackers? (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ))
 - Have you already tried restarting SlimeTora and/or SlimeVR server?
 - Do the trackers connect successfully to HaritoraConfigurator?
 - (Bluetooth) Is your Bluetooth adapter on and supported?
@@ -36,8 +36,8 @@ Make sure you've done the `Body proportions calibration` correctly, either manua
 
 SlimeTora and SlimeVR server doesn't magically fix drift, and nothing will ever permanently fix drift due to the nature of IMU trackers. You can reduce the amount of times you have to recalibrate through some of these ways:
 
-- Changing the sensor mode on the trackers (see [this](Settings.md))
-- Changing `Sensor auto correction` settings on the trackers (see [this](Settings.md#tracker-specific-settings))
+- Changing the sensor mode on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings))
+- Changing `Sensor auto correction` settings on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings#tracker-specific-settings))
 - Doing a sensor reset on the trackers (see [this](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.4h042r0))
 - Increase drift compensation in SlimeVR server
 - Moving large metal objects away from you

@@ -19,10 +19,10 @@ There are few reasons this program exists and why you may consider using it, her
   - As the SlimeVR server supports Linux, SlimeTora also allows you to use your trackers on Linux! Linux users rise up (🖐)!
 
 ## How do I get started/what do I need?
-Check out [this](Getting-Started.md) page.
+Check out [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started) page.
 
 ## What are the recommended SlimeTora settings/what do they do?
-Check out [this](Settings.md) page.
+Check out [this](https://github.com/OCSYT/SlimeTora/wiki/Settings) page.
 
 ## What devices are supported?
 
@@ -58,7 +58,7 @@ Check the table below for the connection modes supported:
 First, check where the program is coming from - is it SlimeTora or SlimeVR server issue?<br>
 
 ### SlimeTora
-Check out the [troubleshooting](Troubleshooting.md) guide to see if your issue can be solved there. Otherwise, create an issue [here](https://github.com/OCSYT/SlimeTora/issues) or join one the following Discord servers listed at the bottom of this page.
+Check out the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting) guide to see if your issue can be solved there. Otherwise, create an issue [here](https://github.com/OCSYT/SlimeTora/issues) or join one the following Discord servers listed at the bottom of this page.
 
 ### SlimeVR
 
@@ -66,7 +66,7 @@ Check out SlimeVR's troubleshooting guide to see if your issue can be solved the
 
 ## I have a suggestion/want to add something!
 
-Thanks for wanting to contribute to the project! If you have the coding knowledge, you can clone the project and build the project (learn more [here](Development.md#build-instructions)) but if not, create an issue [here](https://github.com/OCSYT/SlimeTora/issues) or join the Discord servers listed at the bottom of this page.
+Thanks for wanting to contribute to the project! If you have the coding knowledge, you can clone the project and build the project (learn more [here](https://github.com/OCSYT/SlimeTora/wiki/Development#build-instructions)) but if not, create an issue [here](https://github.com/OCSYT/SlimeTora/issues) or join the Discord servers listed at the bottom of this page.
 
 ## Discord servers
 
