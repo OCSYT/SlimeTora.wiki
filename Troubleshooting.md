@@ -55,6 +55,12 @@ This could be for a multitude of reasons, most commonly an (electro)magnetically
 
 Another reason for this could be unfortunately well.. you! The human body reflects/blocks the 2.4GHz radio signals very well, so you may experience disconnections if the entire tracker is being obstructed by your own body. You can try to mitigate this by adjusting how your trackers are mounted on your body (remember to redo `Automatic mounting calibration` in SlimeVR)
 
+## My tracker settings aren't applying correctly!
+
+This issue is quite weird and needs a lot more testing/data from the community to help fix. If you are experiencing issues, I would highly recommend using the `HaritoraConfigurator` software to apply settings to all trackers instead. Per-tracker settings is also still in beta and may not work correctly.
+
+Follow the standard `General checklist` for ways to potentially fix(?) it.
+
 ## Discord servers (for support)
 
 - [JovannMC's Community](https://discord.gg/XdfnKD9QVM)
