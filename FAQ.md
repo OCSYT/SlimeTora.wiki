@@ -1,0 +1,75 @@
+## What is SlimeTora?
+
+SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/en-us) trackers to the [SlimeVR server](https://docs.slimevr.dev/server/index.html). This can be used to (almost) replace the [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global) software and even get the trackers working on Linux (untested).
+
+## Why would I use SlimeTora?
+
+> TL;DR more accurate tracking, more settings, per-tracker settings, use additional trackers with SlimeVR server, and Linux!
+
+There are few reasons this program exists and why you may consider using it, here are a few of the main ones:<br>
+- Tracker accuracy
+  - You should see massive improvements in terms of the tracker accuracy with SlimeVR. SlimeVR server implements their own "virtual skeletal system" to estimate the positions of the trackers and thus, is more accurate than HaritoraConfigurator.
+- More settings
+  - SlimeVR server has many settings to mess with to improve or personalize your tracking - tracker filtering, drift compensation, etc.
+- Per-tracker settings
+  - SlimeTora allows you to change the settings of each tracker individually, mainly for advanced users.
+- Additional trackers
+  - If you already have other trackers (e.g. `Vive`, `Mocopi`, `Joy-Cons`, etc), they can be used in pair with the HaritoraX trackers via SlimeVR
+- Linux support (maybe?)
+  - As the SlimeVR server supports Linux, SlimeTora also allows you to use your trackers on Linux! Linux users rise up (🖐)!
+
+## How do I get started/what do I need?
+Check out [this](Getting-Started.md) page.
+
+## What are the recommended SlimeTora settings/what do they do?
+Check out [this](Settings.md) page.
+
+## What devices are supported?
+
+> Learn more on the `haritorax-interpreter` repo: https://github.com/JovannMC/haritorax-interpreter
+
+Check the table below for supported devices:
+
+| Device             | Supported | Elbow/Hip support |
+|--------------------|-----------|-------------------|
+| HaritoraX Wireless |     Y     |         Y         |
+| HaritoraX 1.1B     |     X*    |         X*        |
+| HaritoraX 1.1      |     X*    |         X*        |
+| HaritoraX 1.0      |     X*    |         X*        |
+| Haritora           |     X     |         X         |
+
+\* **support for these devices are actively being worked on being implemented and tested**
+
+
+## What connection modes are supported?
+
+> Learn more on the `haritorax-interpreter` repo: https://github.com/JovannMC/haritorax-interpreter
+
+Check the table below for the connection modes supported:
+
+| Communication mode        | Supported |
+|---------------------------|-----------|
+| Bluetooth                 |     Y     |
+| GX6 Communication Dongle  |     Y     |
+| GX2 Communication Dongle  |     Y     |
+
+## I found an issue/bug!
+
+First, check where the program is coming from - is it SlimeTora or SlimeVR server issue?<br>
+
+### SlimeTora
+Check out the [troubleshooting](Troubleshooting.md) guide to see if your issue can be solved there. Otherwise, create an issue [here](https://github.com/OCSYT/SlimeTora/issues) or join one the following Discord servers listed at the bottom of this page.
+
+### SlimeVR
+
+Check out SlimeVR's troubleshooting guide to see if your issue can be solved there. Otherwise, join the SlimeVR Discord server [here](https://discord.gg/slimevr).
+
+## I have a suggestion/want to add something!
+
+Thanks for wanting to contribute to the project! If you have the coding knowledge, you can clone the project and build the project (learn more [here](Development.md#build-instructions)) but if not, create an issue [here](https://github.com/OCSYT/SlimeTora/issues) or join the Discord servers listed at the bottom of this page.
+
+## Discord servers
+
+- [JovannMC's Community](https://discord.gg/XdfnKD9QVM)
+- [Shiftall official](https://discord.gg/U365QSBxUm)
+- [SlimeVR](https://discord.gg/slimevr)
