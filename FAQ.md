@@ -62,7 +62,7 @@ Check out the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubles
 
 ### SlimeVR
 
-Check out SlimeVR's troubleshooting guide to see if your issue can be solved there. Otherwise, join the SlimeVR Discord server [here](https://discord.gg/slimevr).
+Check out SlimeVR's [troubleshooting](https://docs.slimevr.dev/common-issues.html) guide to see if your issue can be solved there. Otherwise, join the SlimeVR Discord server [here](https://discord.gg/slimevr).
 
 ## I have a suggestion/want to add something!
 

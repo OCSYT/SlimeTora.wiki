@@ -20,6 +20,10 @@ Currently WIP, more info will be added soon!
 
 > Check out Shiftall's FAQ for some more info, specifically for the trackers, [here](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.haapch).
 
+## Some of my trackers aren't connecting to SlimeTora!
+
+The most common fix for this is to open the `HaritoraConfigurator` software and make sure they are paired/can connect to the trackers before connecting via SlimeTora again. Unsure why this happens, but this is the most likely fix for you (other than the general checklist).
+
 ## My legs are going backwards!
 
 Make sure you have done `Automatic mounting calibration` in SlimeVR server. Manual mounting calibration does not work well for non-official SlimeVR trackers.

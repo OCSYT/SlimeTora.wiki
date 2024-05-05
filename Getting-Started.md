@@ -5,6 +5,8 @@
 - A supported set of HaritoraX trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ#what-devices-are-supported))
 - Latest version of [SlimeTora](https://github.com/OCSYT/SlimeTora/releases) tab
 - Latest version of [SlimeVR server](https://github.com/SlimeVR/SlimeVR-Server/releases)
+- Latest version of [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global)
+  - The trackers must be paired/connected via the software at least once (and to make sure connections are working)
 
 ## SlimeTora setup
 
@@ -18,6 +20,8 @@
     ![Image of Device Manager under the ports category](https://raw.githubusercontent.com/OCSYT/SlimeTora/main/docs/comports.png)
 - Change the other global settings to your liking (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings#global-settings))
 - Continue to `SlimeVR setup`
+
+> Your trackers must be paired/connected via the HaritoraConfigurator at least once to work. This is also done to make sure there are no issues with the trackers connecting to the PC in general.
 
 ## SlimeVR setup
 
