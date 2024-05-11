@@ -1,4 +1,4 @@
-- [Getting started](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)
+- [Getting Started](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)
 - [FAQ (Frequently Asked Questions)](https://github.com/OCSYT/SlimeTora/wiki/FAQ)
 - [Settings](https://github.com/OCSYT/SlimeTora/wiki/Settings)
 - [Troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting)
