@@ -7,7 +7,7 @@ Currently WIP, more info will be added soon!
 - Have you already tried restarting SlimeTora and/or SlimeVR server?
 - Do the trackers connect successfully to HaritoraConfigurator?
 - (Bluetooth) Is your Bluetooth adapter on and supported?
-  - Not all Bluetooth adapters can support all six trackers at the same time. Also, many adapters that use a CSR chip (`Cambridge Silicon Radio`) such as `TP-Link UB4A` and `TP-Link UB400` are not supported either.
+  - Not all Bluetooth adapters can support all six trackers at the same time.
   - Some known working Bluetooth adapters include: `TP-Link UB500`, `TP-Link UB5A`, `ASUS USB-BT400`, `Plugable USB-BT4LE`, and `Intel AX201` (built-in)
     - Source: [HaritoraX Wireless online manual](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#bookmark=id.1qo806pr5y50)
 - (Bluetooth/HaritoraX Wireless) Are your trackers **not** paired to your PC?
