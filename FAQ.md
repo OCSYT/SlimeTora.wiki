@@ -9,6 +9,9 @@ SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/e
 There are few reasons this program exists and why you may consider using it, here are a few of the main ones:<br>
 - Tracker accuracy
   - You should see massive improvements in terms of the tracker accuracy with SlimeVR. SlimeVR server implements their own "virtual skeletal system" to estimate the positions of the trackers and thus, is more accurate than HaritoraConfigurator.
+- Easier resets
+  - SlimeVR server has different types of resets which might seem confusing (yaw/full/mounting reset), but the main one you would be looking to use is the "Yaw reset".
+  - This essentially makes the trackers face the direction you are facing which fixes most drifting issues (as they are usually yaw drift). Not only is this much quicker, this also can be used while laying or sitting down - just two taps on the chest tracker away!
 - More settings
   - SlimeVR server has many settings to mess with to improve or personalize your tracking - tracker filtering, drift compensation, etc.
 - Per-tracker settings
