@@ -10,7 +10,7 @@ These are explanations of the tracker settings (not new with SlimeTora):
 
 - Sensor mode - `Mode 1` / `Mode 2`
   - This allows you to toggle the use of the magnetometer for tracking. `Mode 1` enables the magnetometer and `Mode 2` disables it.
-  - If you have an unstable geomagnetic environment (red mag status or large metal objects/devices in room), it is best to leave this on `Mode 2` to prevent tracker drift.
+  - If you have an unstable geomagnetic environment (red mag status or large metal objects/devices in room), it is best to leave this on `Mode 2` to reduce the chance of major tracker drift.
   - Otherwise, if you have a stable environment (green/yellow mag status) `Mode 1` is much more accurate.
 - FPS transfer rate - `50 FPS` / `100 FPS`
   - Not much explanation needed, changes how many times the tracker sends data per second.
