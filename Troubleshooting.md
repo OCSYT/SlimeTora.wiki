@@ -1,3 +1,4 @@
+# The wiki will be updated for v1.1.0 soon.
 Currently WIP, more info will be added soon!
 
 ## General checklist
