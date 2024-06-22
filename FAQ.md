@@ -1,3 +1,5 @@
+# The wiki will be updated for v1.1.0 soon.
+
 ## What is SlimeTora?
 
 SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/en-us) trackers to the [SlimeVR server](https://docs.slimevr.dev/server/index.html). This can be used to (almost) replace the [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global) software and even get the trackers working on Linux (untested).
