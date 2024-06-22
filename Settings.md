@@ -1,3 +1,4 @@
+# The wiki will be updated for v1.1.0 soon.
 Here are the explanations of each setting available in SlimeTora, along with recommendations of what to do with them.
 
 - `Setting name` - `Available options`
