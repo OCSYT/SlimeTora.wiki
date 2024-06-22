@@ -1,3 +1,5 @@
+# The wiki will be updated for v1.1.0 soon.
+
 ## Prerequisites
 
 - A PC and VR headset capable of running/streaming SteamVR (Windows/Linux)
