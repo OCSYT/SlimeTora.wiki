@@ -22,7 +22,7 @@
     - Usually, this is the first four (consecutive) available ports. `COM1`/`COM2` are usually already used by other devices, so the ports are likely `COM3`, `COM4`, `COM5` (and `COM6` for GX2).
     - Check `Device Manager` to see what ports are being used by the trackers as `USB Serial Device`s.
       ![Image of Device Manager under the ports category](https://raw.githubusercontent.com/OCSYT/SlimeTora/main/docs/comports.png)
-- Change the other global settings to your liking (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings#global-settings)).
+- Change the program's settings to your liking (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings)).
 - Continue to `SlimeVR setup`.
 
 > Your trackers must be paired/connected via the HaritoraConfigurator at least once to work. This is also done to make sure there are no issues with the trackers connecting to the PC in general.
