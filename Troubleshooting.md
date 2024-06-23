@@ -1,4 +1,3 @@
-# The wiki will be updated for v1.1.0 soon.
 Currently WIP, more info will be added soon!
 
 ## General checklist
@@ -6,6 +5,7 @@ Currently WIP, more info will be added soon!
 - Are you on the latest version of SlimeTora or SlimeVR server?
 - Are you using a supported set of HaritoraX trackers? (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ))
 - Have you already tried restarting SlimeTora and/or SlimeVR server?
+- Is HaritoraConfigurator closed?
 - Do the trackers connect successfully to HaritoraConfigurator?
 - (Bluetooth) Is your Bluetooth adapter on and supported?
   - Not all Bluetooth adapters can support all six trackers at the same time.
@@ -17,9 +17,12 @@ Currently WIP, more info will be added soon!
 - (GX) Are the 2.4GHz channels that the dongle are listening on unique and/or not congested?
   - The channels being used by the dongle can be found in HaritoraConfigurator's "Communication Settings" tab at the bottom.
 - Have you done `Automatic mounting calibration` instead of manual in SlimeVR server?
-- Have you disabled knees under `SteamVR trackers` in SlimeVR server?
 
 > Check out Shiftall's FAQ for some more info, specifically for the trackers, [here](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.haapch).
+
+## I'm stuck on "searching" forever!
+
+Make sure HaritoraConfigurator is closed. Both SlimeTora and HaritoraConfigurator should not be open at the same time.
 
 ## Some of my trackers aren't connecting to SlimeTora!
 
@@ -27,11 +30,11 @@ The most common fix for this is to open the `HaritoraConfigurator` software and 
 
 ## My legs are going backwards!
 
-Make sure you have done `Automatic mounting calibration` in SlimeVR server. Manual mounting calibration does not work well for non-official SlimeVR trackers.
+Make sure you have done `Automatic mounting calibration` in SlimeVR server. Manual mounting calibration does not seem to work well for non-official SlimeVR trackers (or at least, these HaritoraX trackers).
 
 ## My lower-body tracking is off, especially when sitting/laying!
 
-Make sure you have disabled the knees in SlimeVR's settings, under `SteamVR Trackers`.
+Try disabling the knees in SlimeVR's settings under `SteamVR Trackers` to see if it helps (disable `Automatic tracker assignment` then disabling both knees). The knee trackers will still be used for the skeletal tracking in SlimeVR but not appear as extra trackers in SteamVR, which *may* help with some tracking issues in your lower-body.
 
 ## My trackers are not aligned correctly to my body!
 
@@ -64,6 +67,7 @@ Another reason for this could be unfortunately well.. you! The human body reflec
 
 ## My tracker settings aren't applying correctly!
 
+> As of right now, there seems to be no issues with this. This has been left in for reference.
 This issue is quite weird and needs a lot more testing/data from the community to help fix. If you are experiencing issues, I would highly recommend using the `HaritoraConfigurator` software to apply settings to all trackers instead. Per-tracker settings is also still in beta and may not work correctly.
 
 Follow the standard `General checklist` for ways to potentially fix(?) it.

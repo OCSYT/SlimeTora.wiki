@@ -1,8 +1,6 @@
-# The wiki will be updated for v1.1.0 soon.
-
 ## What is SlimeTora?
 
-SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/en-us) trackers to the [SlimeVR server](https://docs.slimevr.dev/server/index.html). This can be used to (almost) replace the [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global) software and even get the trackers working on Linux (untested).
+SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/en-us) trackers to the [SlimeVR server](https://docs.slimevr.dev/server/index.html). This can be used to (almost) replace the [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global) software and even get the trackers working on Linux (needs more testing).
 
 ## Why would I use SlimeTora?
 
@@ -19,7 +17,8 @@ There are few reasons this program exists and why you may consider using it, her
 - Per-tracker settings
   - SlimeTora allows you to change the settings of each tracker individually, mainly for advanced users.
 - Additional trackers
-  - If you already have other trackers (e.g. `Vive`, `Mocopi`, `Joy-Cons`, etc), they can be used in pair with the HaritoraX trackers via SlimeVR
+  - If you already have other trackers (e.g. `Vive`, `Mocopi`, `Joy-Cons`, etc), they can be used in pair with the HaritoraX trackers via SlimeVR.
+  - If you already have another pair of HaritoraX trackers, you can also make use of them!
 - Linux support (maybe?)
   - As the SlimeVR server supports Linux, SlimeTora also allows you to use your trackers on Linux! Linux users rise up (🖐)!
 
@@ -38,13 +37,10 @@ Check the table below for supported devices:
 | Device             | Supported | Elbow/Hip support |
 |--------------------|-----------|-------------------|
 | HaritoraX Wireless |     Y     |         Y         |
-| HaritoraX 1.1B     |     X*    |         X*        |
-| HaritoraX 1.1      |     X*    |         X*        |
-| HaritoraX 1.0      |     X*    |         X*        |
+| HaritoraX 1.1B     |     Y     |         Y         |
+| HaritoraX 1.1      |     Y     |         Y         |
+| HaritoraX 1.0      |     Y     |         Y         |
 | Haritora           |     X     |         X         |
-
-\* **support for these devices are actively being worked on being implemented and tested**
-
 
 ## What connection modes are supported?
 
@@ -54,7 +50,8 @@ Check the table below for the connection modes supported:
 
 | Communication mode        | Supported |
 |---------------------------|-----------|
-| Bluetooth                 |     Y     |
+| Bluetooth (Low Energy)    |     Y     |
+| Bluetooth Classic (COM)   |     Y     |
 | GX6 Communication Dongle  |     Y     |
 | GX2 Communication Dongle  |     Y     |
 

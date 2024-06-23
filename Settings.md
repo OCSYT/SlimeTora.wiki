@@ -1,11 +1,10 @@
-# The wiki will be updated for v1.1.0 soon.
 Here are the explanations of each setting available in SlimeTora, along with recommendations of what to do with them.
 
 - `Setting name` - `Available options`
   - Explanation
   - Woah
 
-## Tracker-specific settings
+## Tracker settings
 
 These are explanations of the tracker settings (not new with SlimeTora):
 
@@ -17,9 +16,11 @@ These are explanations of the tracker settings (not new with SlimeTora):
   - Not much explanation needed, changes how many times the tracker sends data per second.
   - If using Bluetooth, using `50 FPS` may be more stable.
 - Sensor auto correction - `Accelerometer` / `Gyroscope` / `Magnetometer`
-  - This allows for additional data to be used from the enabled sensors for the tracking. There is not much info about this, other than the fact that it is "best not to touch it".
-  - Results from these settings will vary from environment-to-environment, so do your own experimenting.
-  - By default, `accelerometer` is enabled for `HaritoraX Wireless` trackers.
+  - This allows for additional data to be used from the enabled sensors for the tracking. There is not much info about this, other than the fact that it is "best not to touch it" (from CEO of Shiftall).
+  - Results from these settings will vary from environment-to-environment, so do your own testing to see which is best for you.
+  - By default:
+    -  `accelerometer` is enabled for `HaritoraX Wireless` trackers
+    -  `accelerometer` and `gyroscope` is enabled for `HaritoraX Wired` (1.1b/1.1/1.0) trackers.
 
 ## SlimeTora-specific settings
 
@@ -34,15 +35,22 @@ These are explanations of settings that are new with SlimeTora:
   - If using Bluetooth, this censors the serial numbers on both the device name and device id boxes.
   - Could be useful for content creation (video/streaming).
 
-### Global settings
+### Program settings
 
-- Connection mode - `Bluetooth` / `GX(6/2)`
+- Tracker model - `HaritoraX Wireless` / `HaritoraX 1.1b/1.1/1.0`
+  - Changes what trackers the program will search for
+  - Both cannot be enabled at the same time, however a workaround is to extract SlimeTora into two different folders and run both instances separately.
+- Connection mode - `Bluetooth` / `COM / GX(6/2)`
   - Changes how the program connects to the trackers.
-  - Both `Bluetooth` and `GX(6/2)` connection modes can be enabled at the same time, if using elbows for example.
-- COM ports (GX) - (available COM ports)
-  - Select the COM ports the program will listen to for tracker data.
-  - By default, you can select up to 4 (can be overriden with `Bypass port limit`) COM ports to listen to (see [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started#slimetora-setup) to see which ones to select).
-  - The GX6 uses 3 COM ports (two trackers per port) while the GX2 uses 1.
+  - Both connection modes can be enabled at the same time (if using `HaritoraX Wireless`) if combining bluetooth and the dongle.
+- COM ports - (available COM ports)
+  - Select the COM port(s) the program will listen to for tracker data.
+  - For the `HaritoraX Wired` (1.1b/1.1/1.0) models, select the COM port the trackers have been assigned to by your BT adapter.
+    - This can be found in HaritoraConfigurator under `Communication Settings`.
+  - For the `HaritoraX Wireless` with the `GX(6/2)` dongles, you can select up to 4 COM ports to listen to.
+    - See [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started#slimetora-setup) to see which ones to select.
+    - The limit can be overriden with `Bypass port limit`
+  - The GX6 uses 3 COM ports (two trackers per port) while the GX2 uses 1 COM port for both elbows.
 - Tracker visualization FPS - (integer input)
   - Changes the FPS limit on the tracker visualizations.
   - To keep the CPU usage lower, it is set to `10` by default.
@@ -58,9 +66,10 @@ These are explanations of settings that are new with SlimeTora:
 - Bypass port limit - `on` / `off` (switch)
   - Disables the artificial limit on the amount of COM ports you can select (4).
   - Useful in rare cases where you have multiple GX dongles and HaritoraX trackers.
-- Debug tracker data - `on` / `off` (switch)
-  - Allows for logging of the `haritorax-interpreter` console outputs.
-  - **This may cause more lag, higher CPU usage, and huge log files!** Only use if requested or if debugging tracker issues.
+- Logging mode - `Minimal data` / `Extra data` / `All data (!!!)`
+  - Controls how much logs the program outputs.
+  - Generally, setting it higher **may cause more lag, higher CPU usage, and huge log files!**
+  - You would only need to change this if you are troubleshooting an issue or requested to do so.
 
 ### Other settings
 
