@@ -28,9 +28,9 @@ Make sure HaritoraConfigurator is closed. Both SlimeTora and HaritoraConfigurato
 
 The most common fix for this is to open the `HaritoraConfigurator` software and make sure they are paired/can connect to the trackers before connecting via SlimeTora again. Unsure why this happens, but this is the most likely fix for you (other than the general checklist).
 
-## My legs are going backwards!
+## My legs (or other parts) are going backwards!
 
-Make sure you have done `Automatic mounting calibration` in SlimeVR server. Manual mounting calibration does not seem to work well for non-official SlimeVR trackers (or at least, these HaritoraX trackers).
+Double check your tracker assignments and make sure you have done `Automatic mounting calibration` in SlimeVR server. Manual mounting calibration does not seem to work well for non-official SlimeVR trackers (or at least, these HaritoraX trackers).
 
 ## My lower-body tracking is off, especially when sitting/laying!
 

@@ -41,10 +41,10 @@
   - Choose a proportion calibration method (automatic/manual).
 - If this isn't your first time (or skipped initial setup):
   - Accept all popups that mention a "new tracker" was detected (these are your trackers!)
-  - Assign the trackers to your body (shake to identify the trackers).
+  - Assign the trackers to your body (shake to identify the trackers) in `Tracker Assignment`.
   - Perform a `mounting reset` (you should be in a ski pose) or perform an `Automatic Mounting` calibration.
 - If you experience lower-body tracking issues:
-  - Open SlimeVR Server's settings, disable `Automatic tracker assignment`, and disable both knees under `SteamVR trackers`.
+  - Open SlimeVR server's settings, disable `Automatic tracker assignment`, and disable both knees under `SteamVR trackers`.
   - This isn't necessary, but this may help fix certain tracking issues especially when sitting/laying.
 - Check out the rest of SlimeVR and its settings, and you're done!
 
