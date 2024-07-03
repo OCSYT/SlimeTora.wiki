@@ -17,12 +17,15 @@ Currently WIP, more info will be added soon!
 - (GX) Are the 2.4GHz channels that the dongle are listening on unique and/or not congested?
   - The channels being used by the dongle can be found in HaritoraConfigurator's "Communication Settings" tab at the bottom.
 - Have you done `Automatic mounting calibration` instead of manual in SlimeVR server?
+- Are your trackers on the correct connection mode?
+  - On `HaritoraX Wireless`, it can be in either `Bluetooth (LE)` or `GX(6/2)` dongle mode. Make sure they are in the correct mode, referring to the dongle manual [here](https://manual.shiftall.net/en/haritorax-w-dongle).
+  - With the `HaritoraX Wired`, the trackers can be in `Bluetooth (Classic)` (aka "Bluetooth SPP") or `Bluetooth (LE)`. Make sure you are not using `Bluetooth (LE)` (aka "Bluetooth Low Energy") in HaritoraConfigurator.
 
 > Check out Shiftall's FAQ for some more info, specifically for the trackers, [here](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.haapch).
 
 ## I'm stuck on "searching" forever!
 
-Make sure HaritoraConfigurator is closed. Both SlimeTora and HaritoraConfigurator should not be open at the same time.
+If on the `HaritoarX Wired` or `HaritoraX Wireless` with any of the `GX(6/2)` dongles, make sure the correct COM ports have been selected (refer to [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)). Also, HaritoraConfigurator should be closed; both SlimeTora and HaritoraConfigurator should not be open at the same time as more than one app cannot communicate with a COM port at a time.
 
 ## Some of my trackers aren't connecting to SlimeTora!
 
