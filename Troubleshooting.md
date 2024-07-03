@@ -71,6 +71,7 @@ Another reason for this could be unfortunately well.. you! The human body reflec
 ## My tracker settings aren't applying correctly!
 
 > As of right now, there seems to be no issues with this. This has been left in for reference.
+
 This issue is quite weird and needs a lot more testing/data from the community to help fix. If you are experiencing issues, I would highly recommend using the `HaritoraConfigurator` software to apply settings to all trackers instead. Per-tracker settings is also still in beta and may not work correctly.
 
 Follow the standard `General checklist` for ways to potentially fix(?) it.
