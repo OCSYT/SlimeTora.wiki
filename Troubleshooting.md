@@ -1,5 +1,11 @@
 Currently WIP, more info will be added soon!
 
+## Discord servers (for support)
+
+- [JovannMC's Community](https://discord.gg/XdfnKD9QVM) (main support server)
+- [Shiftall official](https://discord.gg/U365QSBxUm)
+- [SlimeVR](https://discord.gg/slimevr)
+
 ## General checklist
 
 - Are you on the latest version of SlimeTora or SlimeVR server?
@@ -75,9 +81,3 @@ Another reason for this could be unfortunately well.. you! The human body reflec
 This issue is quite weird and needs a lot more testing/data from the community to help fix. If you are experiencing issues, I would highly recommend using the `HaritoraConfigurator` software to apply settings to all trackers instead. Per-tracker settings is also still in beta and may not work correctly.
 
 Follow the standard `General checklist` for ways to potentially fix(?) it.
-
-## Discord servers (for support)
-
-- [JovannMC's Community](https://discord.gg/XdfnKD9QVM)
-- [Shiftall official](https://discord.gg/U365QSBxUm)
-- [SlimeVR](https://discord.gg/slimevr)
