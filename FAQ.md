@@ -72,6 +72,6 @@ Thanks for wanting to contribute to the project! If you have the coding knowledg
 
 ## Discord servers
 
-- [JovannMC's Community](https://discord.gg/XdfnKD9QVM)
+- [JovannMC's Community](https://discord.gg/XdfnKD9QVM) (main support server)
 - [Shiftall official](https://discord.gg/U365QSBxUm)
 - [SlimeVR](https://discord.gg/slimevr)
