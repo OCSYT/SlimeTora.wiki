@@ -10,6 +10,8 @@ Currently WIP, more info will be added soon!
 
 - Are you on the latest version of SlimeTora or SlimeVR server?
 - Are you using a supported set of HaritoraX trackers? (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ))
+- Has the SlimeVR add-on for SteamVR been installed/enabled correctly (SteamVR settings > Manage Add-ons)?
+- Did you install SlimeVR server while SteamVR is closed/outside of VR?
 - Have you already tried restarting SlimeTora and/or SlimeVR server?
 - Is HaritoraConfigurator closed?
 - Do the trackers connect successfully to HaritoraConfigurator?
@@ -41,9 +43,17 @@ The most common fix for this is to open the `HaritoraConfigurator` software and 
 
 Double check your tracker assignments and make sure you have done `Automatic mounting calibration` in SlimeVR server. Manual mounting calibration does not seem to work well for non-official SlimeVR trackers (or at least, these HaritoraX trackers).
 
+## "Automatic proportions" is disabled/trackers won't show up in SteamVR!
+
+Assuming of course you have your VR headset on at this stage, make sure the SlimeVR add-on in SteamVR has been installed/enabled correctly. You can check this by looking for `slimevr` in SteamVR settings > Manage Add-ons and enable if it disabled. If it is not installed correctly and isn't showing up, try reinstalling the SlimeVR server.
+
+You may also install the SlimeVR add-on manually by downloading the driver from the [GitHub repo](https://github.com/SlimeVR/SlimeVR-OpenVR-Driver/tree/main) (Code > Download ZIP), and extracting the contents of the `/driver/slimevr` folder into `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\slimevr` (create the `slimevr` folder if it doesn't exist).
+
 ## My lower-body tracking is off, especially when sitting/laying!
 
 Try disabling the knees in SlimeVR's settings under `SteamVR Trackers` to see if it helps (disable `Automatic tracker assignment` then disabling both knees). The knee trackers will still be used for the skeletal tracking in SlimeVR but not appear as extra trackers in SteamVR, which *may* help with some tracking issues in your lower-body.
+
+By default, SlimeVR uses the `prediction` mode setting to estimate where your trackers will be, so switching from it to `smoothing` or `no filtering` may help with the trackers being out-of-place.
 
 ## My trackers are not aligned correctly to my body!
 
