@@ -39,6 +39,8 @@ If on the `HaritoarX Wired` or `HaritoraX Wireless` with any of the `GX(6/2)` do
 
 The most common fix for this is to open the `HaritoraConfigurator` software and make sure they are paired/can connect to the trackers before connecting via SlimeTora again. Unsure why this happens, but this is the most likely fix for you (other than the general checklist).
 
+If you are using Bluetooth (Classic/LE), the trackers have a pretty large delay when you stop the connection on SlimeTora. This is especially noticeable when you restart the connection quickly as the trackers will have not fully disconnected yet. Make sure to wait at least 10 seconds before attempting a reconnection, or wait until the tracker LEDs indicate it has disconnected (e.g. slow blinking).
+
 ## My legs (or other parts) are going backwards!
 
 Double check your tracker assignments and make sure you have done `Automatic mounting calibration` in SlimeVR server. Manual mounting calibration does not seem to work well for non-official SlimeVR trackers (or at least, these HaritoraX trackers).
@@ -53,7 +55,7 @@ You may also install the SlimeVR add-on manually by downloading the driver from 
 
 Try disabling the knees in SlimeVR's settings under `SteamVR Trackers` to see if it helps (disable `Automatic tracker assignment` then disabling both knees). The knee trackers will still be used for the skeletal tracking in SlimeVR but not appear as extra trackers in SteamVR, which *may* help with some tracking issues in your lower-body.
 
-By default, SlimeVR uses the `prediction` mode setting to estimate where your trackers will be, so switching from it to `smoothing` or `no filtering` may help with the trackers being out-of-place.
+By default, SlimeVR uses the `prediction` filtering setting to estimate where your trackers will be, so switching from it to `smoothing` or `no filtering` may also help with the trackers being out-of-place.
 
 ## My trackers are not aligned correctly to my body!
 
@@ -86,7 +88,7 @@ Another reason for this could be unfortunately well.. you! The human body reflec
 
 ## My tracker settings aren't applying correctly!
 
-> As of right now, there seems to be no issues with this. This has been left in for reference.
+> As of right now, there only seems to be issues with per-tracker settings for the `HaritoraX Wireless`. This has been left in for reference.
 
 This issue is quite weird and needs a lot more testing/data from the community to help fix. If you are experiencing issues, I would highly recommend using the `HaritoraConfigurator` software to apply settings to all trackers instead. Per-tracker settings is also still in beta and may not work correctly.
 
