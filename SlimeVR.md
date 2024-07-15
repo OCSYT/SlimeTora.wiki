@@ -27,3 +27,10 @@ The **yaw reset** will be the main reset you will be using, which makes the trac
 A **full reset** is the most accurate one and completely restores to the default pose to fix the trackers on all axis, however standing up straight while looking forward is required.
 
 A **mounting reset** is only really used when the position of your trackers _physically move_ and you need to reset the mounting positions - you need to be in a ski position to perform this.
+
+To perform these resets, SlimeTora has set up your tracker buttons to perform them instead of using SlimeVR's built-in "tap-based" resets. The following gestures can be used (within 0.5s) to perform the resets (on *any* of the trackers, and *any* of their buttons):
+
+- 1 click = yaw reset
+- 2 clicks = full reset
+- 3 clicks = mounting reset
+- 4 clicks = pause/unpause tracking
