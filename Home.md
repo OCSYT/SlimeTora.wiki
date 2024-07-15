@@ -4,4 +4,6 @@ SlimeTora is a program that connects the HaritoraX trackers to the SlimeVR serve
 
 Check out the sidebar to navigate the wiki (or get started [here](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)).
 
+**New to SlimeVR and SlimeVR server?** Read the SlimeVR basics wiki page [here](https://github.com/OCSYT/SlimeTora/wiki/SlimeVR).
+
 **For support, join the Discord server: https://discord.gg/XdfnKD9QVM**

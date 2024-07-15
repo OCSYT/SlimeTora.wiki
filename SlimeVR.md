@@ -6,7 +6,7 @@ This page contains some basic information of what SlimeVR and the server is for 
 
 ## About SlimeVR
 
-The [SlimeVR](https://www.crowdsupply.com/slimevr/slimevr-full-body-tracker) project is a set of open-source hardware and software which provide full-body tracking functionality in VR. The SlimeVR _trackers_, like HaritoraX trackers, uses internal sensors (IMUs) such as accelerometers and gyroscopes to estimate your limb positions via the rotation and acceleration data from the sensors - this erases the need for base stations and allows for occlusion of the trackers. The SlimeVR _server_ is the software that puts everything together, providing the communication between multiple sensors/trackers to SteamVR.
+The [SlimeVR](https://www.crowdsupply.com/slimevr/slimevr-full-body-tracker) project is a set of open-source hardware and software which provide full-body tracking functionality in VR. The SlimeVR _trackers_, like HaritoraX trackers, uses internal sensors (IMUs) such as accelerometers and gyroscopes to estimate your limb positions via the rotation and acceleration data from the sensors - this erases the need for base stations and allows for occlusion of the trackers (you can hide under something without losing tracking, like a blanket!). The SlimeVR _server_ is the software that puts everything together, providing the communication between multiple sensors/trackers to SteamVR.
 
 ## SlimeVR Server
 

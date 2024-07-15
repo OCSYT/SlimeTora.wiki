@@ -43,7 +43,7 @@ Check the table below for supported devices:
 | HaritoraX 1.1B     | Y         | Y                 |
 | HaritoraX 1.1      | Y         | Y                 |
 | HaritoraX 1.0      | Y         | Y                 |
-| Haritora           | X         | X                 |
+| Haritora           | ?         | ?                 |
 
 ## What connection modes are supported?
 
