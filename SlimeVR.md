@@ -2,6 +2,8 @@
 
 ## SlimeVR basics
 
+> More information can be found on the SlimeVR documentation [here](https://docs.slimevr.dev/).
+
 This page contains some basic information of what SlimeVR and the server is for users who are completely new to the project. This provides information on what SlimeVR is, explaining some differences between HaritoraConfigurator and SlimeVR server in more detail, and how the resets/calibrations work in SlimeVR.
 
 ## About SlimeVR
@@ -28,7 +30,7 @@ A **full reset** is the most accurate one and completely restores to the default
 
 A **mounting reset** is only really used when the position of your trackers _physically move_ and you need to reset the mounting positions - you need to be in a ski position to perform this.
 
-To perform these resets, SlimeTora has set up your tracker buttons to perform them instead of using SlimeVR's built-in "tap-based" resets. The following gestures can be used (within 0.5s) to perform the resets (on *any* of the trackers, and *any* of their buttons):
+To perform these resets, SlimeTora has set up your tracker buttons to perform them instead of using SlimeVR's built-in "tap-based" resets. The following gestures can be used (within 0.5s) to perform the resets (on _any_ of the trackers, and _any_ of their buttons):
 
 - 1 click = yaw reset
 - 2 clicks = full reset

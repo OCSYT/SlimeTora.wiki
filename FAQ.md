@@ -31,6 +31,10 @@ Check out [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started) page.
 
 Check out [this](https://github.com/OCSYT/SlimeTora/wiki/Settings) page.
 
+## How do I perform a reset/how do the resets differ?
+
+Check out [this](https://github.com/OCSYT/SlimeTora/wiki/SlimeVR#resets--calibration) page.
+
 ## What devices are supported?
 
 > Learn more on the `haritorax-interpreter` repo: https://github.com/JovannMC/haritorax-interpreter

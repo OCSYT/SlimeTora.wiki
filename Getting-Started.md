@@ -50,6 +50,6 @@
   - This isn't necessary, but this may help fix certain tracking issues especially when sitting/laying - more info in the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting#my-lower-body-tracking-is-off-especially-when-sittinglaying) wiki page.
 - Check out the rest of SlimeVR and its settings, and you're done!
 
-> Note that SlimeVR's resets differ to HaritoraConfigurator's and has three different resets (yaw/full/mounting) which are used for different reasons. Check the [SlimeVR Basics](https://github.com/OCSYT/SlimeTora/wiki/SlimeVR) page in this wiki or the [SlimeVR documentation](https://docs.slimevr.dev/index.html) for more information.
+> Note that SlimeVR's resets differ to HaritoraConfigurator's and has three different resets (yaw/full/mounting) which are used for different reasons. **Please** check the [SlimeVR Basics](https://github.com/OCSYT/SlimeTora/wiki/SlimeVR) page in this wiki for more information, specifically the `Resets & calibration` section.
 
 If you experience any issues, make sure to check out the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting) wiki page.
