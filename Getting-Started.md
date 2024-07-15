@@ -17,8 +17,8 @@
   - Select the supported connection mode you want to use to connect to your trackers (`Bluetooth`/`COM / GX(6/2)`).
     - These two modes can also be used at the same time if on `HaritoraX Wireless`.
   - (`COM`/`HaritoraX 1.1b/1.1/1.0`) Select the COM port your bluetooth adapter has assigned the trackers to.
-    - This can be found in HaritoraConfigurator's "communication settings".
-  - (`GX(6/2)` dongles) Select up to 4 COM ports that your trackers are on (3 if only using GX6, 4 if using GX6+GX2).
+    - The port for the `HaritoraX 1.1b/1.1/1.0` (wired) trackers can be found in HaritoraConfigurator's "communication settings".
+  - (`COM`/`GX(6/2)`/`HaritoraX Wireless`) Select up to 4 COM ports that your trackers are on (3 if only using GX6, 4 if using GX6+GX2).
     - Usually, this is the first four (consecutive) available ports. `COM1`/`COM2` are usually already used by other devices, so the ports are likely `COM3`, `COM4`, `COM5` (and `COM6` for GX2).
     - Check `Device Manager` to see what ports are being used by the trackers as `USB Serial Device`s.
       ![Image of Device Manager under the ports category](https://raw.githubusercontent.com/OCSYT/SlimeTora/main/docs/comports.png)
@@ -42,12 +42,12 @@
 - If this isn't your first time (or skipped initial setup):
   - Accept all popups that mention a "new tracker" was detected (these are your trackers!)
   - Assign the trackers to your body (shake to identify the trackers) in `Tracker Assignment`.
-  - Perform a `mounting reset` (you should be in a ski pose) or perform an `Automatic Mounting` calibration.
+  - Perform an `Automatic Mounting` calibration or a `mounting reset` (you should be in the ski pose).
 - If you experience lower-body tracking issues:
   - Open SlimeVR server's settings, disable `Automatic tracker assignment`, and disable both knees under `SteamVR trackers`.
-  - This isn't necessary, but this may help fix certain tracking issues especially when sitting/laying.
+  - This isn't necessary, but this may help fix certain tracking issues especially when sitting/laying - more info in the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting#my-lower-body-tracking-is-off-especially-when-sittinglaying) wiki page.
 - Check out the rest of SlimeVR and its settings, and you're done!
 
-> Note that SlimeVR's resets differ to HaritoraConfigurator's and has three different resets (yaw/full/mounting) which are used for different reasons. Check the [SlimeVR documentation](https://docs.slimevr.dev/index.html) for more information.
+> Note that SlimeVR's resets differ to HaritoraConfigurator's and has three different resets (yaw/full/mounting) which are used for different reasons. Check the [SlimeVR Basics](https://github.com/OCSYT/SlimeTora/wiki/SlimeVR) page in this wiki or the [SlimeVR documentation](https://docs.slimevr.dev/index.html) for more information.
 
 If you experience any issues, make sure to check out the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting) wiki page.

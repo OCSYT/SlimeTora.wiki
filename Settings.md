@@ -19,8 +19,8 @@ These are explanations of the tracker settings (not new with SlimeTora):
   - This allows for additional data to be used from the enabled sensors for the tracking. There is not much info about this, other than the fact that it is "best not to touch it" (from CEO of Shiftall).
   - Results from these settings will vary from environment-to-environment, so do your own testing to see which is best for you.
   - By default:
-    -  `accelerometer` is enabled for `HaritoraX Wireless` trackers
-    -  `accelerometer` and `gyroscope` is enabled for `HaritoraX Wired` (1.1b/1.1/1.0) trackers.
+    - `accelerometer` is enabled for `HaritoraX Wireless` trackers
+    - `accelerometer` and `gyroscope` is enabled for `HaritoraX Wired` (1.1b/1.1/1.0) trackers.
 
 ## SlimeTora-specific settings
 

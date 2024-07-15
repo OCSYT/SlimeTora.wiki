@@ -7,6 +7,7 @@ SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/e
 > TL;DR more accurate tracking, more settings, per-tracker settings, use additional trackers with SlimeVR server, and Linux!
 
 There are few reasons this program exists and why you may consider using it, here are a few of the main ones:<br>
+
 - Tracker accuracy
   - You should see massive improvements in terms of the tracker accuracy with SlimeVR. SlimeVR server implements their own "virtual skeletal system" to estimate the positions of the trackers and thus, is more accurate than HaritoraConfigurator.
 - Easier resets
@@ -23,9 +24,11 @@ There are few reasons this program exists and why you may consider using it, her
   - As the SlimeVR server supports Linux, SlimeTora also allows you to use your trackers on Linux! Linux users rise up (🖐)!
 
 ## How do I get started/what do I need?
+
 Check out [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started) page.
 
 ## What are the recommended SlimeTora settings/what do they do?
+
 Check out [this](https://github.com/OCSYT/SlimeTora/wiki/Settings) page.
 
 ## What devices are supported?
@@ -35,12 +38,12 @@ Check out [this](https://github.com/OCSYT/SlimeTora/wiki/Settings) page.
 Check the table below for supported devices:
 
 | Device             | Supported | Elbow/Hip support |
-|--------------------|-----------|-------------------|
-| HaritoraX Wireless |     Y     |         Y         |
-| HaritoraX 1.1B     |     Y     |         Y         |
-| HaritoraX 1.1      |     Y     |         Y         |
-| HaritoraX 1.0      |     Y     |         Y         |
-| Haritora           |     X     |         X         |
+| ------------------ | --------- | ----------------- |
+| HaritoraX Wireless | Y         | Y                 |
+| HaritoraX 1.1B     | Y         | Y                 |
+| HaritoraX 1.1      | Y         | Y                 |
+| HaritoraX 1.0      | Y         | Y                 |
+| Haritora           | X         | X                 |
 
 ## What connection modes are supported?
 
@@ -48,18 +51,19 @@ Check the table below for supported devices:
 
 Check the table below for the connection modes supported:
 
-| Communication mode        | Supported |
-|---------------------------|-----------|
-| Bluetooth (Low Energy)    |     Y     |
-| Bluetooth Classic (COM)   |     Y     |
-| GX6 Communication Dongle  |     Y     |
-| GX2 Communication Dongle  |     Y     |
+| Communication mode       | Supported |
+| ------------------------ | --------- |
+| Bluetooth (Low Energy)   | Y         |
+| Bluetooth Classic (COM)  | Y         |
+| GX6 Communication Dongle | Y         |
+| GX2 Communication Dongle | Y         |
 
 ## I found an issue/bug!
 
 First, check where the program is coming from - is it SlimeTora or SlimeVR server issue?<br>
 
 ### SlimeTora
+
 Check out the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting) guide to see if your issue can be solved there. Otherwise, create an issue [here](https://github.com/OCSYT/SlimeTora/issues) or join one the following Discord servers listed at the bottom of this page.
 
 ### SlimeVR
