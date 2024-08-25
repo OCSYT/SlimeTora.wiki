@@ -20,7 +20,7 @@ There are few reasons this program exists and why you may consider using it, her
 - Additional trackers
   - If you already have other trackers (e.g. `Vive`, `Mocopi`, `Joy-Cons`, etc), they can be used in pair with the HaritoraX trackers via SlimeVR.
   - If you already have another pair of HaritoraX trackers, you can also make use of them!
-- Linux support (maybe?)
+- Linux support
   - As the SlimeVR server supports Linux, SlimeTora also allows you to use your trackers on Linux! Linux users rise up (🖐)!
 
 ## How do I get started/what do I need?

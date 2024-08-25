@@ -26,24 +26,34 @@ Currently WIP, more info will be added soon!
   - The channels being used by the dongle can be found in HaritoraConfigurator's "Communication Settings" tab at the bottom.
 - Have you done `Automatic mounting calibration` instead of manual in SlimeVR server?
 - Are your trackers on the correct connection mode?
-  - On `HaritoraX Wireless`, it can be in either `Bluetooth (LE)` or `GX(6/2)` dongle mode. Make sure they are in the correct mode, referring to the dongle manual [here](https://manual.shiftall.net/en/haritorax-w-dongle).
-  - With the `HaritoraX Wired`, the trackers can be in `Bluetooth (Classic)` (aka "Bluetooth SPP") or `Bluetooth (LE)`. Make sure you are not using `Bluetooth (LE)` (aka "Bluetooth Low Energy") in HaritoraConfigurator.
+  - On `HaritoraX Wireless`, it can be in either `Bluetooth (LE)` or `GX(6/2)` dongle mode. Make sure the trackers are in the correct connection mode, referring to the dongle manual [here](https://manual.shiftall.net/en/haritorax-w-dongle).
+  - With the `HaritoraX Wired`, the trackers can be in `Bluetooth (Classic)` (aka "Bluetooth SPP") or `Bluetooth (LE)`. Make sure you are not using `Bluetooth (LE)` (aka "Bluetooth Low Energy") in HaritoraConfigurator, which is used for mobile versions of HaritoraConfigurator.
 
 > Check out Shiftall's FAQ for some more info, specifically for the trackers, [here](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.haapch).
 
 ## I'm stuck on "searching" forever!
 
-If on the `HaritoarX Wired` or `HaritoraX Wireless` with any of the `GX(6/2)` dongles, make sure the correct COM ports have been selected (refer to [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)). Also, HaritoraConfigurator should be closed; both SlimeTora and HaritoraConfigurator should not be open at the same time as more than one app cannot communicate with a COM port at a time.
+If on the `HaritoraX Wired` or `HaritoraX Wireless` with any of the `GX(6/2)` dongles, make sure the correct COM ports have been selected (refer to [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)). Also, HaritoraConfigurator should be closed; both SlimeTora and HaritoraConfigurator should not be open at the same time as more than one app cannot communicate with a COM port at a time.
+
+If you are using the `HaritoraX Wireless` with any of the `GX(6/2)` dongles and you don't have all your trackers connected, you may experience a ~5 second delay before the program actually finds your trackers (instead of being instant) from `v1.2.0` and upwards. This is due to backend changes with `haritorax-interpreter`, it should eventually connect to your trackers however it may or may not be buggy. It is highly recommended you turn on all your trackers before starting a connection - this logic will be redone at some point to prevent this.
 
 ## Some of my trackers aren't connecting to SlimeTora!
 
-The most common fix for this is to open the `HaritoraConfigurator` software and make sure they are paired/can connect to the trackers before connecting via SlimeTora again. Unsure why this happens, but this is the most likely fix for you (other than the general checklist).
+The most common fix for this is to open the `HaritoraConfigurator` software and make sure they are paired/can connect to the trackers before connecting via SlimeTora again. Unsure why this happens, but this is the most likely fix for you (other than the general checklist) - this especially applies for `HaritoraX Wireless` users using any of the `GX(6/2)` dongles.
 
-If you are using Bluetooth (Classic/LE), the trackers have a pretty large delay when you stop the connection on SlimeTora. This is especially noticeable when you restart the connection quickly as the trackers will have not fully disconnected yet. Make sure to wait at least 10 seconds before attempting a reconnection, or wait until the tracker LEDs indicate it has disconnected (e.g. slow blinking).
+If you are using Bluetooth (Classic/LE), the trackers have a pretty large delay when you stop the connection on SlimeTora. This is especially noticeable when you restart the connection quickly as the trackers will have not fully disconnected yet. Make sure to wait at least 10 seconds before attempting a reconnection, or wait until the tracker LEDs indicate it has disconnected (slow blinking).
 
 ## My legs (or other parts) are going backwards!
 
-Double check your tracker assignments and make sure you have done `Automatic mounting calibration` in SlimeVR server. Manual mounting calibration does not seem to work well for non-official SlimeVR trackers (or at least, these HaritoraX trackers).
+Double check your tracker assignments and make sure you have done `Automatic mounting calibration` in SlimeVR server - you may want to attempt it multiple times if the first doesn't work. Manual mounting calibration seems to be a bit finicky with the trackers and may need some messing with to get right.
+
+## My full body tracking is off!
+
+The most likely cause for this is an incorrect calibration - try to redo the calibration steps in SlimeVR to improve the results. The following video by ZRock35 is a great guide on how to get the best results for SlimeVR calibration: https://www.youtube.com/watch?v=SYqfQdVseF4
+
+By default, SlimeVR uses the `prediction` filtering setting to estimate where your trackers will be, so switching from it to `smoothing` or `no filtering` may also help with the trackers being out-of-place (unconfirmed).
+
+If you are experiencing issues specifically with lower-body, try disabling the knees in SlimeVR's settings under `SteamVR Trackers` to see if it helps (disable `Automatic tracker assignment` then disabling both knees). The knee trackers will still be used for the skeletal tracking in SlimeVR but not appear as extra trackers in SteamVR, which _may_ help with some tracking issues in your lower-body.
 
 ## "Automatic proportions" is disabled/trackers won't show up in SteamVR!
 
@@ -51,44 +61,39 @@ Assuming of course you have your VR headset on at this stage, make sure the Slim
 
 You may also install the SlimeVR add-on manually by downloading the driver from the [GitHub repo](https://github.com/SlimeVR/SlimeVR-OpenVR-Driver/tree/main) (Code > Download ZIP), and extracting the contents of the `/driver/slimevr` folder into `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\slimevr` (create the `slimevr` folder if it doesn't exist).
 
-## My lower-body tracking is off, especially when sitting/laying!
-
-Try disabling the knees in SlimeVR's settings under `SteamVR Trackers` to see if it helps (disable `Automatic tracker assignment` then disabling both knees). The knee trackers will still be used for the skeletal tracking in SlimeVR but not appear as extra trackers in SteamVR, which _may_ help with some tracking issues in your lower-body.
-
-By default, SlimeVR uses the `prediction` filtering setting to estimate where your trackers will be, so switching from it to `smoothing` or `no filtering` may also help with the trackers being out-of-place.
-
 ## My trackers are not aligned correctly to my body!
 
-Make sure you've done the `Body proportions calibration` correctly, either manually or automatically, and also make sure you have done `Automatic mounting calibration`, **NOT** manual. You can also change settings in the game you are running (e.g. VRChat's IK settings like `Legacy calibration`) or change the positions of the trackers physically.
+Make sure you've done the `Body proportions calibration` correctly, either manually or automatically, and also make sure you have done `Automatic mounting calibration` (as manual mounting is quite finicky with these trackers). You can also change settings in the game you are running (e.g. VRChat's IK settings like `Legacy calibration`) or change the positions of the trackers physically.
 
-The SlimeVR documentation site also has a list of recommended settings to use for `VRChat`: https://docs.slimevr.dev/tools/vrchat-config.html
+The SlimeVR documentation site also has a list of recommended settings to use for VRChat: https://docs.slimevr.dev/tools/vrchat-config.html
 
 ## I'm still experiencing a ton of drift with SlimeTora!
 
 SlimeTora and SlimeVR server doesn't magically fix drift, and nothing will ever permanently fix drift due to the nature of IMU trackers. You can reduce the amount of times you have to recalibrate through some of these ways:
 
-- Changing the sensor mode on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings))
-- Changing `Sensor auto correction` settings on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings#tracker-specific-settings))
-- Doing a sensor reset on the trackers (see [this](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.4h042r0))
-- Increase drift compensation in SlimeVR server
+- Changing the `Sensor mode` setting on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings))
+- Changing the `Sensor auto correction` settings on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings#tracker-specific-settings))
+- Doing a "sensor reset" on the trackers (see [this](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.4h042r0))
+- Increasing the `Drift compensation` setting in SlimeVR server
 - Moving large metal objects away from you
 - Turning off unnecessary devices in the room
 
 ## My trackers disconnect randomly, are unstable, or laggy!
 
-This could be for a multitude of reasons, most commonly an (electro)magnetically noisy environment. There are some things you can do to try to reduce this:
+This could be for a multitude of reasons, most commonly an (electro)magnetically noisy environment. You can use your phone and download a magnetometer app to see how stable your environment is. There are some things you can do to try to stabilize your environment:
 
 - Moving large metal objects away from you
 - Turning off unnecessary devices in the room
 - Buy and use the GX(6/2) dongles instead
 - (GX) Changing the 2.4GHz channels the dongle is listening to in HaritoraConfigurator
 - (Bluetooth) Switching `FPS transfer rate` to `50 FPS`
+- (Bluetooth) Disable other Bluetooth adapters (e.g. disable built-in BT adapter if you have an external adapter)
 
 Another reason for this could be unfortunately well.. you! The human body reflects/blocks the 2.4GHz radio signals very well, so you may experience disconnections if the entire tracker is being obstructed by your own body. You can try to mitigate this by adjusting how your trackers are mounted on your body (remember to redo `Automatic mounting calibration` in SlimeVR)
 
 ## My tracker settings aren't applying correctly!
 
-> As of right now, there only seems to be issues with per-tracker settings for the `HaritoraX Wireless`. This has been left in for reference.
+> As of right now, there only seems to be issues with _per-tracker_ settings for the `HaritoraX Wireless` with the `GX(6/2)` dongles. This has been left in for reference.
 
 This issue is quite weird and needs a lot more testing/data from the community to help fix. If you are experiencing issues, I would highly recommend using the `HaritoraConfigurator` software to apply settings to all trackers instead. Per-tracker settings is also still in beta and may not work correctly.
 

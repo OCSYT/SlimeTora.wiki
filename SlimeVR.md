@@ -24,7 +24,7 @@ As mentioned earlier, the SlimeVR server uses your body proportions to calculate
 
 Due to the nature of IMU trackers, drifting is inevitable and you will need to reset every once in a while. On the HaritoraConfigurator, this would be performed with the 5 trigger presses while standing straight, and then another 5 trigger presses in a ski position. With SlimeVR server, it is _much much_ easier (though may not seem like it at first). There are three different types of resets you can perform in SlimeVR server - **yaw reset**, **full reset**, and **mounting reset**.
 
-The **yaw reset** will be the main reset you will be using, which makes the trackers all face the same direction (fixing drift on one axis, usually yaw). This is the fastest reset and while it may be less accurate, you can perform this reset while laying down or sitting so you don't have to get up - just straighten your limbs!
+The **yaw reset** will be the main reset you will be using, which makes the trackers all face the same direction (fixing drift on one axis, usually yaw). This is the fastest reset and while it may be less accurate than a "full reset", you can perform this reset while laying down or sitting so you don't have to get up - just straighten your limbs!
 
 A **full reset** is the most accurate one and completely restores to the default pose to fix the trackers on all axis, however standing up straight while looking forward is required.
 

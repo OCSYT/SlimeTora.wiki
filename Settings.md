@@ -16,7 +16,7 @@ These are explanations of the tracker settings (not new with SlimeTora):
   - Not much explanation needed, changes how many times the tracker sends data per second.
   - If using Bluetooth, using `50 FPS` may be more stable.
 - Sensor auto correction - `Accelerometer` / `Gyroscope` / `Magnetometer`
-  - This allows for additional data to be used from the enabled sensors for the tracking. There is not much info about this, other than the fact that it is "best not to touch it" (from CEO of Shiftall).
+  - This allows for additional data to be used from the enabled sensors for the tracking. There is not much info about this, other than the fact that it is "best not to touch it" (from CEO of Shiftall). It seems to perform "dynamic calibration" with the sensors that are enabled.
   - Results from these settings will vary from environment-to-environment, so do your own testing to see which is best for you.
   - By default:
     - `accelerometer` is enabled for `HaritoraX Wireless` trackers
@@ -28,6 +28,9 @@ These are explanations of settings that are new with SlimeTora:
 
 ### Tracker information
 
+- Compact view - `on` / `off` (switch)
+  - use the more compact cards when displaying tracker information.
+  - Allows you to see most, if not, all trackers without scrolling very far.
 - Tracker visualization - `on` / `off` (switch)
   - See a visualization of the trackers' rotation and acceleration (gravity) directly in SlimeTora.
   - This increases CPU usage by a bit, so it's best to keep this disabled during normal use.
@@ -55,6 +58,18 @@ These are explanations of settings that are new with SlimeTora:
   - Changes the FPS limit on the tracker visualizations.
   - To keep the CPU usage lower, it is set to `10` by default.
 
+#### Update checking
+
+- App updates - `on` / `off` (switch)
+  - Enables update checking for the app when starting SlimeTora.
+  - If an update is found, a message will appear that can bring you to the releases page.
+- Update channel - `Stable` / `Beta`
+  - Changes the type of updates you will be notified for, if `App updates` are enabled.
+  - `Stable` only searches for full releases, while `Beta` includes pre-releases (such as alphas, betas, and release candidates).
+- Translation updates - `on` / `off` (switch)
+  - Enables update checking (and automatic updating) for translations of SlimeTora.
+  - If an update is found, a message will appear allowing you to download the latest translations.
+
 ### Debugging
 
 - Write to log files - `on` / `off` (switch)
@@ -68,7 +83,7 @@ These are explanations of settings that are new with SlimeTora:
   - Useful in rare cases where you have multiple GX dongles and HaritoraX trackers.
 - Logging mode - `Minimal data` / `Extra data` / `All data (!!!)`
   - Controls how much logs the program outputs.
-  - Generally, setting it higher **may cause more lag, higher CPU usage, and huge log files!**
+  - Generally, setting it higher **may cause more lag, higher CPU usage, and huge log files (if enabled)!**
   - You would only need to change this if you are troubleshooting an issue or requested to do so.
 
 ### Other settings
