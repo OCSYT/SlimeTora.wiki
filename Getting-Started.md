@@ -57,17 +57,16 @@
   - Accept all popups that mention a "new tracker" was detected at any point during the setup (these are your trackers!)
   - Skip the `Input Wi-Fi credentials` screen by pressing `Skip Wi-Fi settings`.
   - Press `I put stickers and straps!`.
-  - Assign the trackers to your body (shake to identify the trackers).
+  - Assign the trackers to your body (shake to identify the trackers, or physically double tap them).
   - (**IMPORTANT**) Perform `Automatic Mounting` to calibrate the mounting positions.
     - Manual mounting does not seem to work well for non-official SlimeVR trackers (or at least, these HaritoraX trackers).
   - Choose a proportion calibration method (automatic/manual).
 - If this isn't your first time (or skipped initial setup):
   - Accept all popups that mention a "new tracker" was detected (these are your trackers!)
-  - Assign the trackers to your body (shake to identify the trackers) in `Tracker Assignment`.
+  - Assign the trackers to your body (shake to identify the trackers, or physically double tap them) in `Tracker Assignment`.
   - Perform an `Automatic Mounting` calibration or a `mounting reset` (you should be in the ski pose).
-- If you experience lower-body tracking issues:
-  - Open SlimeVR server's settings, disable `Automatic tracker assignment`, and disable both knees under `SteamVR trackers`.
-  - This isn't necessary, but this may help fix certain tracking issues especially when sitting/laying - more info in the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting#my-lower-body-tracking-is-off-especially-when-sittinglaying) wiki page.
+- If you experience tracking issues:
+  - Refer to the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting#my-full-body-tracking-is-off) wiki page for some information why your tracking may be off.
 - Check out the rest of SlimeVR and its settings, and you're done!
 
 > Note that SlimeVR's resets differ to HaritoraConfigurator's and has three different resets (yaw/full/mounting) which are used for different reasons. **Please** check the [SlimeVR Basics](https://github.com/OCSYT/SlimeTora/wiki/SlimeVR) page in this wiki for more information, specifically the `Resets & calibration` section.
