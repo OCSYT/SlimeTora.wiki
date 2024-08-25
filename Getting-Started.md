@@ -20,25 +20,30 @@
 ### Automatic setup
 
 - Press "Automatic setup" and follow the instructions that follow in the app
-![Automatic setup explanation in onboarding process](images/onboarding_automatic_setup.png)
+  ![Automatic setup explanation in onboarding process](images/onboarding_automatic_setup.png)
 
 ### Manual setup
 
 - Press "Manual setup (skip)" and scroll down to "Program settings":
+
   - Select the model of HaritoraX trackers you have under "Tracker model" (`HaritoraX Wireless`/`HaritoraX 1.1b/1.1/1.0`).
+
   ![Tracker model setting](images/program_settings_tracker_model.png)
+
   - Select the supported connection mode you want to use to connect to your trackers (`Bluetooth`/`COM / GX(6/2)`).
     - These two modes can also be used at the same time if on `HaritoraX Wireless`.
-    ![Connection mode setting](images/program_settings_connection_mode.png)
+      ![Connection mode setting](images/program_settings_connection_mode.png)
   - (`COM`/`HaritoraX 1.1b/1.1/1.0`) Select the COM port your bluetooth adapter has assigned the trackers to.
     - The port for the `HaritoraX 1.1b/1.1/1.0` (wired) trackers can be found in HaritoraConfigurator's "communication settings".
   - (`COM`/`GX(6/2)`/`HaritoraX Wireless`) Select up to 4 COM ports that your trackers are on (3 if only using GX6, 4 if using GX6+GX2).
     - Usually, this is the first four (consecutive) available ports. `COM1`/`COM2` are usually already used by other devices, so the ports are likely `COM3`, `COM4`, `COM5` (and `COM6` for GX2).
     - Check `Device Manager` to see what ports are being used by the trackers as `USB Serial Device`s.
       ![Image of Device Manager under the ports category](https://raw.githubusercontent.com/OCSYT/SlimeTora/main/docs/comports.png)
-  ![COM ports setting](images/program_settings_com_ports.png)
+
+![COM ports setting](images/program_settings_com_ports.png)
+
 - Change the program's settings to your liking (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings)).
-![Tracker settings section](images/tracker_settings_settings.png)
+  ![Tracker settings section](images/tracker_settings_settings.png)
 - Continue to `SlimeVR setup`.
 
 > Your trackers must be paired/connected via the HaritoraConfigurator at least once to work. This is also done to make sure there are no issues with the trackers connecting to the PC in general.
@@ -47,7 +52,7 @@
 
 - Download and install the latest release of [SlimeVR server](https://github.com/SlimeVR/SlimeVR-Server/releases).
 - Run the program, turn on your trackers, and press `Start connection` in SlimeTora.
-![SlimeVR onboarding process](images/slimevr_onboarding.png)
+- ![SlimeVR onboarding process](images/slimevr_onboarding.png)
 - If running SlimeVR server for the first time, go through the initial setup:
   - Accept all popups that mention a "new tracker" was detected at any point during the setup (these are your trackers!)
   - Skip the `Input Wi-Fi credentials` screen by pressing `Skip Wi-Fi settings`.
