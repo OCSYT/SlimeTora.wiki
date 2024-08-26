@@ -13,6 +13,7 @@
 
 - Download the latest release of SlimeTora in the [releases](https://github.com/OCSYT/SlimeTora/releases) tab.
 - Extract the zip archive into its own folder and run the program (`SlimeTora[.exe]`).
+  - On Linux, make sure to mark the binary as executable: `chmod +x ./SlimeTora`
 - The "onboarding" screen will appear. Choose how you want to set up SlimeTora, automatic or manual.
   - Automatic setup is recommended and will guide you through the setup process in-app. You may skip the following instructions and focus on the app's instructions instead.
   - If you would like to set it up manually (or automatic setup does not work for whatever reason), read on to `Manual setup`.
