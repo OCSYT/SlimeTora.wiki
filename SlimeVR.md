@@ -16,7 +16,7 @@ There are some key differences between the HaritoraConfigurator software and Sli
 
 The server also allows you to set the trackers to any of the defined positions on the body instead of each tracker having a pre-defined position, allowing for using any of the trackers in any position (e.g. as elbows). You have way more control over your tracking with the vast amount of settings you can mess with.
 
-Because SlimeVR server is open-sourced, this allows for pretty much any device with the right sensors to be used as slime trackers - have some Joy-Cons (via [SlimeVR Wranger](https://docs.slimevr.dev/tools/slimevr-wrangler.html))? Old phones? Even your spare Android smartwatches can work as slime trackers (both via [owoTrack](https://docs.slimevr.dev/tools/owoTrack.html))! Open-source software FTW!
+Because SlimeVR server is open-sourced, this allows for pretty much any device with the right sensors to be used as slime trackers - have some Joy-Cons (via [SlimeVR Wranger](https://docs.slimevr.dev/tools/slimevr-wrangler.html))? Old phones? Even your spare Android smartwatches can work as slime trackers (both via [owoTrack](https://docs.slimevr.dev/tools/owoTrack.html))! And of course, the HaritoraX trackers can work as well, which is why you are on the **_SlimeTora_** wiki. Open-source software FTW!
 
 ## Resets & calibration
 

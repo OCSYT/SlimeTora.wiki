@@ -2,6 +2,8 @@
 
 SlimeTora is a program that connects the HaritoraX trackers to the SlimeVR server so you can use them as SlimeVR trackers, coming with additional features such as per-tracker settings. It supports the `HaritoraX Wireless` and `HaritoraX Wired` (1.1b/1.1/1.0) models.
 
+If you would like to contribute to the wiki, please find us in the support Discord server found below.
+
 **Check out the sidebar or see below to navigate the wiki:**
 
 - [Getting Started](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)

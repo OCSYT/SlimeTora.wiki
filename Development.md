@@ -8,7 +8,7 @@
 - Install the dependencies - `npm i`
 - Start the dev environment - `npm start` or `npm run dev` (doesn't remove `dist/` folder)
 - Make your changes and build - `npm run build` (creates folders and zips under `build/`)
-  - Note that the OS you are developing on will be the only build artifact made that will work. GitHub Actions is used to build both Windows and Linux builds.
+  - Note that the OS you are developing on will be the only build artifact made that will work. GitHub Actions is used to build both Windows and Linux builds for distribution.
 
 ## SlimeTora's code
 

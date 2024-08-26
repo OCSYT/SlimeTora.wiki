@@ -1,5 +1,3 @@
-Currently WIP, more info will be added soon!
-
 ## Discord servers (for support)
 
 - [JovannMC's Community](https://discord.gg/XdfnKD9QVM) (main support server)
@@ -8,23 +6,28 @@ Currently WIP, more info will be added soon!
 
 ## General checklist
 
+- Have you tried restarting SlimeTora and/or SlimeVR server?
 - Are you on the latest version of SlimeTora or SlimeVR server?
 - Are you using a supported set of HaritoraX trackers? (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ))
 - Has the SlimeVR add-on for SteamVR been installed/enabled correctly (SteamVR settings > Manage Add-ons)?
 - Did you install SlimeVR server while SteamVR is closed/outside of VR?
-- Have you already tried restarting SlimeTora and/or SlimeVR server?
 - Is HaritoraConfigurator closed?
 - Do the trackers connect successfully to HaritoraConfigurator?
 - (Bluetooth) Is your Bluetooth adapter on and supported?
-  - Not all Bluetooth adapters can support all six trackers at the same time.
+  - Not all Bluetooth adapters can support the trackers due to missing features/being unable to handle six trackers (for HaritoraX Wireless)
+  - Generally, Bluetooth `4.2`/`5.0` and above adapters should work with both models of trackers.
   - Some known working Bluetooth adapters include: `TP-Link UB500`, `TP-Link UB5A`, `ASUS USB-BT400`, `Plugable USB-BT4LE`, and `Intel AX201` (built-in)
     - Source: [HaritoraX Wireless online manual](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#bookmark=id.1qo806pr5y50)
 - (Bluetooth/HaritoraX Wireless) Are your trackers **not** paired to your PC?
+- (COM/HaritoraX Wired) Are your trackers paired via bluetooth to your PC?
 - (Bluetooth) Have you tried using 50 FPS mode?
 - (GX) Is the dongle properly connected?
 - (GX) Are the 2.4GHz channels that the dongle are listening on unique and/or not congested?
   - The channels being used by the dongle can be found in HaritoraConfigurator's "Communication Settings" tab at the bottom.
+  ![GX6 and GX2 channels on HaritoraConfigurator](images/haritoraconfigurator_gx_channels.png)
 - Have you done `Automatic mounting calibration` instead of manual in SlimeVR server?
+  - You may need to do it multiple times if the first doesn't detect the mounting position correctly.
+  - If nothing else, you can always use the manual calibration but may be quite finicky.
 - Are your trackers on the correct connection mode?
   - On `HaritoraX Wireless`, it can be in either `Bluetooth (LE)` or `GX(6/2)` dongle mode. Make sure the trackers are in the correct connection mode, referring to the dongle manual [here](https://manual.shiftall.net/en/haritorax-w-dongle).
   - With the `HaritoraX Wired`, the trackers can be in `Bluetooth (Classic)` (aka "Bluetooth SPP") or `Bluetooth (LE)`. Make sure you are not using `Bluetooth (LE)` (aka "Bluetooth Low Energy") in HaritoraConfigurator, which is used for mobile versions of HaritoraConfigurator.
