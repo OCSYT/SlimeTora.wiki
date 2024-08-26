@@ -8,7 +8,7 @@
 
 - Have you tried restarting SlimeTora and/or SlimeVR server?
 - Are you on the latest version of SlimeTora or SlimeVR server?
-- Are you using a supported set of HaritoraX trackers? (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ))
+- Are you using a supported set of HaritoraX trackers? (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ) for the supported models)
 - Has the SlimeVR add-on for SteamVR been installed/enabled correctly (SteamVR settings > Manage Add-ons)?
 - Did you install SlimeVR server while SteamVR is closed/outside of VR?
 - Is HaritoraConfigurator closed?
@@ -56,7 +56,7 @@ The most likely cause for this is an incorrect calibration - try to redo the cal
 
 By default, SlimeVR uses the `prediction` filtering setting to estimate where your trackers will be, so switching from it to `smoothing` or `no filtering` may also help with the trackers being out-of-place (unconfirmed).
 
-If you are experiencing issues specifically with lower-body, try disabling the knees in SlimeVR's settings under `SteamVR Trackers` to see if it helps (disable `Automatic tracker assignment` then disabling both knees). The knee trackers will still be used for the skeletal tracking in SlimeVR but not appear as extra trackers in SteamVR, which _may_ help with some tracking issues in your lower-body.
+If you are experiencing issues specifically with lower-body, it is still usually a calibration issue so as mentioned above, try to redo the calibration. You may also try disabling the knees in SlimeVR's settings under `SteamVR Trackers` to see if it helps (disable `Automatic tracker assignment` then disabling both knees). The knee trackers will still be used for the skeletal tracking in SlimeVR but not appear as extra trackers in SteamVR, which _may_ help with some tracking issues in your lower-body.
 
 ## "Automatic proportions" is disabled/trackers won't show up in SteamVR!
 
@@ -74,9 +74,9 @@ The SlimeVR documentation site also has a list of recommended settings to use fo
 
 SlimeTora and SlimeVR server doesn't magically fix drift, and nothing will ever permanently fix drift due to the nature of IMU trackers. You can reduce the amount of times you have to recalibrate through some of these ways:
 
-- Changing the `Sensor mode` setting on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings))
-- Changing the `Sensor auto correction` settings on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings#tracker-specific-settings))
-- Doing a "sensor reset" on the trackers (see [this](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.4h042r0))
+- Changing the `Sensor mode` setting on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings) for explanations)
+- Changing the `Sensor auto correction` settings on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings#tracker-specific-settings) for explanations)
+- Doing a "sensor reset" on the trackers (see [this](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.4h042r0) to learn how to)
 - Increasing the `Drift compensation` setting in SlimeVR server
 - Moving large metal objects away from you
 - Turning off unnecessary devices in the room

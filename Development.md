@@ -2,7 +2,7 @@
 
 ## Build instructions
 
-- Install the required Visual Studio tools to build the native Node.js modules (see [this](https://github.com/nodejs/node-gyp#on-windows))
+- Install the required Visual Studio tools to build the native Node.js modules (see [this](https://github.com/nodejs/node-gyp#on-windows) for instructions)
 - Run `pip install setuptools` with [Python 3.12](https://www.python.org/downloads/) in a terminal
 - Clone the project - `git clone https://github.com/OCSYT/SlimeTora.git`
 - Install the dependencies - `npm i`

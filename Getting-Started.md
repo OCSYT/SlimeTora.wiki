@@ -2,7 +2,7 @@
 
 - A PC and VR headset capable of running/streaming SteamVR (Windows/Linux)
   - Optionally, you can instead use OSC in SlimeVR to forward the data to a standalone HMD (e.g. Quest, Pico, etc).
-- A supported set of HaritoraX trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ#what-devices-are-supported))
+- A supported set of HaritoraX trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ#what-devices-are-supported) for the supported models)
 - Latest version of [SlimeTora](https://github.com/OCSYT/SlimeTora/releases)
 - Latest version of [SlimeVR server](https://github.com/SlimeVR/SlimeVR-Server/releases)
   - **New to SlimeVR and SlimeVR server?** Read the SlimeVR basics wiki page [here](https://github.com/OCSYT/SlimeTora/wiki/SlimeVR).
@@ -43,9 +43,9 @@
 
 ![COM ports setting](images/program_settings_com_ports.png)
 
-- Change the program's settings to your liking (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings)).
+- Change the program's settings to your liking (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings) for explanations).
   ![Tracker settings section](images/tracker_settings_settings.png)
-- Continue to `SlimeVR setup`.
+- Continue to [SlimeVR setup](#slimevr-setup).
 
 > Your trackers must be paired/connected via the HaritoraConfigurator at least once to work. This is also done to make sure there are no issues with the trackers connecting to the PC in general.
 
@@ -61,8 +61,8 @@
   - Skip the `Input Wi-Fi credentials` screen by pressing `Skip Wi-Fi settings`.
   - Press `I put stickers and straps!`.
   - Assign the trackers to your body (shake to identify the trackers, or physically double tap them).
-  - (**IMPORTANT**) Perform `Automatic Mounting` to calibrate the mounting positions.
-    - Manual mounting does not seem to work well for non-official SlimeVR trackers (or at least, these HaritoraX trackers).
+  - Perform `Automatic Mounting` to calibrate the mounting positions.
+    - Manual mounting seems to be quite finicky and you may need to mess with it to get it right (which is why automatic is recommended)
   - Choose a proportion calibration method (automatic/manual).
 - If this isn't your first time (or skipped initial setup):
   - Accept all popups that mention a "new tracker" was detected (these are your trackers!)
