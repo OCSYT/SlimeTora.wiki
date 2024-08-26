@@ -12,10 +12,10 @@
 ## SlimeTora setup
 
 - Download the latest release of SlimeTora in the [releases](https://github.com/OCSYT/SlimeTora/releases) tab.
-- Extract the zip archive into its own folder and run the program (`SlimeTora.exe`).
+- Extract the zip archive into its own folder and run the program (`SlimeTora[.exe]`).
 - The "onboarding" screen will appear. Choose how you want to set up SlimeTora, automatic or manual.
   - Automatic setup is recommended and will guide you through the setup process in-app. You may skip the following instructions and focus on the app's instructions instead.
-  - If you would like to set it up manually (or automatic setup does not work), read on to `Manual setup`
+  - If you would like to set it up manually (or automatic setup does not work for whatever reason), read on to `Manual setup`.
 
 ### Automatic setup
 
@@ -36,7 +36,7 @@
   - (`COM`/`HaritoraX 1.1b/1.1/1.0`) Select the COM port your bluetooth adapter has assigned the trackers to.
     - The port for the `HaritoraX 1.1b/1.1/1.0` (wired) trackers can be found in HaritoraConfigurator's "communication settings".
   - (`COM`/`GX(6/2)`/`HaritoraX Wireless`) Select up to 4 COM ports that your trackers are on (3 if only using GX6, 4 if using GX6+GX2).
-    - Usually, this is the first four (consecutive) available ports. `COM1`/`COM2` are usually already used by other devices, so the ports are likely `COM3`, `COM4`, `COM5` (and `COM6` for GX2).
+    - Usually, this is the first four (consecutive) available ports. Some COM ports (e.g. `COM1`) are usually already used by other devices like your motherboard, so the ports are likely `COM2`, `COM3`, `COM4` (and `COM5` for GX2).
     - Check `Device Manager` to see what ports are being used by the trackers as `USB Serial Device`s.
       ![Image of Device Manager under the ports category](https://raw.githubusercontent.com/OCSYT/SlimeTora/main/docs/comports.png)
 
@@ -52,7 +52,9 @@
 
 - Download and install the latest release of [SlimeVR server](https://github.com/SlimeVR/SlimeVR-Server/releases).
 - Run the program, turn on your trackers, and press `Start connection` in SlimeTora.
-- ![SlimeVR onboarding process](images/slimevr_onboarding.png)
+
+![SlimeVR onboarding process](images/slimevr_onboarding.png)
+
 - If running SlimeVR server for the first time, go through the initial setup:
   - Accept all popups that mention a "new tracker" was detected at any point during the setup (these are your trackers!)
   - Skip the `Input Wi-Fi credentials` screen by pressing `Skip Wi-Fi settings`.
@@ -65,10 +67,8 @@
   - Accept all popups that mention a "new tracker" was detected (these are your trackers!)
   - Assign the trackers to your body (shake to identify the trackers, or physically double tap them) in `Tracker Assignment`.
   - Perform an `Automatic Mounting` calibration or a `mounting reset` (you should be in the ski pose).
-- If you experience tracking issues:
-  - Refer to the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting#my-full-body-tracking-is-off) wiki page for some information why your tracking may be off.
 - Check out the rest of SlimeVR and its settings, and you're done!
 
 > Note that SlimeVR's resets differ to HaritoraConfigurator's and has three different resets (yaw/full/mounting) which are used for different reasons. **Please** check the [SlimeVR Basics](https://github.com/OCSYT/SlimeTora/wiki/SlimeVR) page in this wiki for more information, specifically the `Resets & calibration` section.
 
-If you experience any issues, make sure to check out the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting) wiki page.
+If you experience any issues (e.g. tracking), make sure to check out the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubleshooting) wiki page.
