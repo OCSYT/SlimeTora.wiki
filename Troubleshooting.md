@@ -24,7 +24,7 @@
 - (GX) Is the dongle properly connected?
 - (GX) Are the 2.4GHz channels that the dongle are listening on unique and/or not congested?
   - The channels being used by the dongle can be found in HaritoraConfigurator's "Communication Settings" tab at the bottom.
-  ![GX6 and GX2 channels on HaritoraConfigurator](images/haritoraconfigurator_gx_channels.png)
+  ![GX6 and GX2 channels on HaritoraConfigurator](./images/haritoraconfigurator_gx_channels.png)
 - Have you done `Automatic mounting calibration` instead of manual in SlimeVR server?
   - You may need to do it multiple times if the first doesn't detect the mounting position correctly.
   - If nothing else, you can always use the manual calibration but may be quite finicky.
@@ -62,7 +62,7 @@ If you are experiencing issues specifically with lower-body, it is still usually
 
 Assuming of course you have your VR headset on at this stage, make sure the SlimeVR add-on in SteamVR has been installed/enabled correctly. You can check this by looking for `slimevr` in SteamVR settings > Manage Add-ons and enable if it disabled. If it is not installed correctly and isn't showing up, try reinstalling the SlimeVR server.
 
-You may also install the SlimeVR add-on manually by downloading the driver from the [GitHub repo](https://github.com/SlimeVR/SlimeVR-OpenVR-Driver/tree/main) (Code > Download ZIP), and extracting the contents of the `/driver/slimevr` folder into `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\slimevr` for Windows or `~/.steam/root/steamapps/common/SteamVR/drivers/` for Linux (create the `slimevr` directory if it doesn't exist).
+You may also install the SlimeVR add-on manually by downloading the [latest release](https://github.com/SlimeVR/SlimeVR-OpenVR-Driver/releases/latest) of the driver, then copying the `slimevr` folder from the archive into `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\` for Windows or `~/.steam/root/steamapps/common/SteamVR/drivers/` for Linux (create the `slimevr` directory if it doesn't exist).
 
 ## My trackers are not aligned correctly to my body!
 
