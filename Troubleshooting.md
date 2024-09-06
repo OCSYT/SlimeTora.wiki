@@ -24,7 +24,6 @@
 - (GX) Is the dongle properly connected?
 - (GX) Are the 2.4GHz channels that the dongle are listening on unique and/or not congested?
   - The channels being used by the dongle can be found in HaritoraConfigurator's "Communication Settings" tab at the bottom.
-  
   ![GX6 and GX2 channels on HaritoraConfigurator](./images/haritoraconfigurator_gx_channels.png)
 - Have you done `Automatic mounting calibration` instead of manual in SlimeVR server?
   - You may need to do it multiple times if the first doesn't detect the mounting position correctly.
