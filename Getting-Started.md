@@ -9,6 +9,41 @@
 - Latest version of [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global)
   - The trackers must be paired/connected via the software at least once (and to make sure connections are working).
 
+## Linux-specific prerequisites
+
+> This only applies to Linux users. If on Windows, skip this section.
+
+Depending on how you are connecting your trackers, you will need to follow these steps to allow SlimeTora (more specifically, the backend `haritorax-interpreter`) to communicate with your trackers:
+
+### COM/Serial port
+
+- Run `sudo usermod -a -G dialout $USER` in your terminal
+- Restart your computer
+
+### Bluetooth (LE)
+
+> See https://github.com/chrvadala/node-ble/tree/main?tab=readme-ov-file#provide-permissions for more info
+
+- Create a new dbus rule (e.g. `/etc/dbus-1/system.d/node-ble.conf`)
+- Insert the following as the contents, changing `%userid%` with your user
+
+```
+<!DOCTYPE busconfig PUBLIC "-//freedesktop//DTD D-BUS Bus Configuration 1.0//EN"
+  "http://www.freedesktop.org/standards/dbus/1.0/busconfig.dtd">
+<busconfig>
+  <policy user="%userid%">
+   <allow own="org.bluez"/>
+    <allow send_destination="org.bluez"/>
+    <allow send_interface="org.bluez.GattCharacteristic1"/>
+    <allow send_interface="org.bluez.GattDescriptor1"/>
+    <allow send_interface="org.freedesktop.DBus.ObjectManager"/>
+    <allow send_interface="org.freedesktop.DBus.Properties"/>
+  </policy>
+</busconfig>
+```
+
+- Restart your computer
+
 ## SlimeTora setup
 
 - Download the latest release of SlimeTora in the [releases](https://github.com/OCSYT/SlimeTora/releases) tab.
@@ -47,7 +82,7 @@
   ![Tracker settings section](./images/tracker_settings_settings.png)
 - Continue to [SlimeVR setup](#slimevr-setup).
 
-> Your trackers must be paired/connected via the HaritoraConfigurator at least once to work. This is also done to make sure there are no issues with the trackers connecting to the PC in general.
+> It is highly recommended to make sure your trackers are paired/can be connected to HaritoraConfigurator/VR Manager before using the app to make it easier to troubleshoot if you experience issues.
 
 ## SlimeVR setup
 

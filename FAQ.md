@@ -1,6 +1,6 @@
 ## What is SlimeTora?
 
-SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/en-us) trackers to the [SlimeVR server](https://docs.slimevr.dev/server/index.html). This can be used to (almost) replace the [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global) software and even get the trackers working on Linux (needs more testing).
+SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/en-us) trackers to the [SlimeVR server](https://docs.slimevr.dev/server/index.html). This can be used to replace the [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global) (and in-beta VR Manager) software and even get the trackers working on Linux.
 
 ## Why would I use SlimeTora?
 
@@ -14,12 +14,13 @@ There are few reasons this program exists and why you may consider using it, her
   - SlimeVR server has different types of resets which might seem confusing (yaw/full/mounting reset), but the main one you would be looking to use is the "Yaw reset".
   - This essentially makes the trackers face the direction you are facing which fixes most drifting issues (as they are usually yaw drift). Not only is this much quicker, this also can be used while laying or sitting down - just two taps on the chest tracker away!
 - More settings
-  - SlimeVR server has many settings to mess with to improve or personalize your tracking - tracker filtering, drift compensation, etc.
+  - SlimeVR server has many settings to mess with to improve or personalize your tracking - tracker filtering, leg tweaks (like floor clip and toe snapping), etc.
 - Per-tracker settings
   - SlimeTora allows you to change the settings of each tracker individually, mainly for advanced users.
 - Additional trackers
-  - If you already have other trackers (e.g. `Vive`, `Mocopi`, `Joy-Cons`, etc), they can be used in pair with the HaritoraX trackers via SlimeVR.
-  - If you already have another pair of HaritoraX trackers, you can also make use of them!
+  - If you already have other trackers (e.g. `Vive`, `Mocopi`, `Joy-Cons`, `owoTrack`, etc), they can be used in pair with the HaritoraX trackers via SlimeVR.
+  - If you already have another pair of HaritoraX trackers, you can also make use of them! Just extract two instances of SlimeTora and run each one.
+    - It is required you have two separate folders/instances of SlimeTora, as there will be config file conflicts (same MAC address for two separate "rightAnkle" trackers, for example)
 - Linux support
   - As the SlimeVR server supports Linux, SlimeTora also allows you to use your trackers on Linux! Linux users rise up (🖐)!
 
@@ -72,7 +73,7 @@ Check out the [troubleshooting](https://github.com/OCSYT/SlimeTora/wiki/Troubles
 
 ### SlimeVR
 
-Check out SlimeVR's [troubleshooting](https://docs.slimevr.dev/common-issues.html) guide to see if your issue can be solved there. Otherwise, join the SlimeVR Discord server [here](https://discord.gg/slimevr).
+Check out SlimeVR's [troubleshooting](https://docs.slimevr.dev/common-issues.html) guide to see if your issue can be solved there. Otherwise, join the SlimeVR Discord server [here](https://discord.gg/slimevr) (or any of the others listed at the bottom of this page).
 
 ## I have a suggestion/want to add something!
 

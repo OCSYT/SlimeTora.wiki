@@ -24,7 +24,7 @@
 - (GX) Is the dongle properly connected?
 - (GX) Are the 2.4GHz channels that the dongle are listening on unique and/or not congested?
   - The channels being used by the dongle can be found in HaritoraConfigurator's "Communication Settings" tab at the bottom.
-  ![GX6 and GX2 channels on HaritoraConfigurator](./images/haritoraconfigurator_gx_channels.png)
+    ![GX6 and GX2 channels on HaritoraConfigurator](./images/haritoraconfigurator_gx_channels.png)
 - Have you done `Automatic mounting calibration` instead of manual in SlimeVR server?
   - You may need to do it multiple times if the first doesn't detect the mounting position correctly.
   - If nothing else, you can always use the manual calibration but may be quite finicky.
@@ -40,15 +40,21 @@ If on the `HaritoraX Wired` or `HaritoraX Wireless` with any of the `GX(6/2)` do
 
 If you are using the `HaritoraX Wireless` with any of the `GX(6/2)` dongles and you don't have all your trackers connected, you may experience a ~5 second delay before the program actually finds your trackers (instead of being instant) from `v1.2.0` and upwards. This is due to backend changes with `haritorax-interpreter`, it should eventually connect to your trackers however it may or may not be buggy. It is highly recommended you turn on all your trackers before starting a connection - this logic will be redone at some point to prevent this.
 
+> For more troubleshooting measures, refer to the instructions right below this troubleshooting question (`Some of my trackers aren't connecting to SlimeTora!`).
+
 ## Some of my trackers aren't connecting to SlimeTora!
 
-The most common fix for this is to open the `HaritoraConfigurator` software and make sure they are paired/can connect to the trackers before connecting via SlimeTora again. Unsure why this happens, but this is the most likely fix for you (other than the general checklist) - this especially applies for `HaritoraX Wireless` users using any of the `GX(6/2)` dongles.
+The most common fix for this is to open the `HaritoraConfigurator`/`VR Manager` software and make sure they are paired/can connect to the trackers before connecting via SlimeTora again. This is the most likely fix for you (other than the general checklist). Also within the app, make sure the COM communication channels are unique and none are the same.
+
+(**v1.3.0 & above**) If you are using the `HaritoraX Wireless` with the `GX(6/2)` dongles, you can instead use the "Manage GX(6/2) pairing" window to re-pair your trackers within the app, without `HaritoraConfigurator`/`VR Manager`. For whatever reason, the trackers seem to unpair from the dongle(s) every once in a while. Also make sure each COM port has a unique channel - none should be the same.
+
+(**v1.2.2 & below**) Also for `HaritoraX Wireless` users with the `GX(6/2)` dongles, you can press _any_ button at least once on _all_ your trackers as you start the connection. This is a workaround for a rare issue where the correct information isn't sent as the COM port is opened - it is recommended to update to `v1.3.0` and above which should fix the issue.
 
 If you are using Bluetooth (Classic/LE), the trackers have a pretty large delay when you stop the connection on SlimeTora. This is especially noticeable when you restart the connection quickly as the trackers will have not fully disconnected yet. Make sure to wait at least 10 seconds before attempting a reconnection, or wait until the tracker LEDs indicate it has disconnected (slow blinking).
 
 ## My legs (or other parts) are going backwards!
 
-Double check your tracker assignments and make sure you have done `Automatic mounting calibration` in SlimeVR server - you may want to attempt it multiple times if the first doesn't work. Manual mounting calibration seems to be a bit finicky with the trackers and may need some messing with to get right.
+Double check your tracker assignments and make sure you have done `Automatic mounting calibration` in SlimeVR server - you may want to attempt it multiple times if the first doesn't work, adjusting your pose (like bending down lower). Manual mounting calibration seems to be a bit finicky with the trackers and may need some messing with to get right.
 
 ## My full body tracking is off!
 
@@ -77,7 +83,9 @@ SlimeTora and SlimeVR server doesn't magically fix drift, and nothing will ever 
 - Changing the `Sensor mode` setting on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings) for explanations)
 - Changing the `Sensor auto correction` settings on the trackers (see [this](https://github.com/OCSYT/SlimeTora/wiki/Settings#tracker-specific-settings) for explanations)
 - Doing a "sensor reset" on the trackers (see [this](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.4h042r0) to learn how to)
-- Increasing the `Drift compensation` setting in SlimeVR server
+- **NOT** using the `Drift compensation` setting in SlimeVR server
+  - Drift compensation should only be used on bad IMUs, such as Joy-Cons and owoTrack
+  - You may experience _even worse_ drift with the setting on
 - Moving large metal objects away from you
 - Turning off unnecessary devices in the room
 
@@ -96,7 +104,7 @@ Another reason for this could be unfortunately well.. you! The human body reflec
 
 ## My tracker settings aren't applying correctly!
 
-> As of right now, there only seems to be issues with _per-tracker_ settings for the `HaritoraX Wireless` with the `GX(6/2)` dongles. This has been left in for reference.
+> Issues from applying tracker settings should now be fixed and fully stable - this has been left in for reference.
 
 This issue is quite weird and needs a lot more testing/data from the community to help fix. If you are experiencing issues, I would highly recommend using the `HaritoraConfigurator` software to apply settings to all trackers instead. Per-tracker settings is also still in beta and may not work correctly.
 

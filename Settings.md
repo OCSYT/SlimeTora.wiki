@@ -29,8 +29,8 @@ These are explanations of settings that are new with SlimeTora:
 ### Tracker information
 
 - Compact view - `on` / `off` (switch)
-  - use the more compact cards when displaying tracker information.
-  - Allows you to see most, if not, all trackers without scrolling very far.
+  - Use the more compact cards when displaying tracker information.
+  - Allows you to see most, if not, all your connected trackers without scrolling.
 - Tracker visualization - `on` / `off` (switch)
   - See a visualization of the trackers' rotation and acceleration (gravity) directly in SlimeTora.
   - This increases CPU usage by a bit, so it's best to keep this disabled during normal use.
@@ -57,6 +57,10 @@ These are explanations of settings that are new with SlimeTora:
 - Tracker visualization FPS - (integer input)
   - Changes the FPS limit on the tracker visualizations.
   - To keep the CPU usage lower, it is set to `10` by default.
+- Tracker heartbeat interval - (integer input)
+  - Changes how frequently the app sends a "heartbeat" packet to the trackers to keep them connected.
+  - Value is in milliseconds, default is `2000` (2 seconds).
+  - Not recommended to change.
 
 #### Update checking
 
@@ -75,9 +79,6 @@ These are explanations of settings that are new with SlimeTora:
 - Write to log files - `on` / `off` (switch)
   - Allows for logging of `main` and `renderer` console outputs to a log file (`YYYYMMDD.txt`).
   - Used to debug the program and help solve issues.
-- Skip SlimeVR check - `on` / `off` (switch)
-  - Disables the `SlimeVR not found` error when starting a connection.
-  - Useful to debug SlimeTora issues.
 - Bypass port limit - `on` / `off` (switch)
   - Disables the artificial limit on the amount of COM ports you can select (4).
   - Useful in rare cases where you have multiple GX dongles and HaritoraX trackers.
