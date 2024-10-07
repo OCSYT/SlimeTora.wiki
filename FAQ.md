@@ -1,6 +1,6 @@
 ## What is SlimeTora?
 
-SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/en-us) trackers to the [SlimeVR server](https://docs.slimevr.dev/server/index.html). This can be used to replace the [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global) (and in-beta VR Manager) software and even get the trackers working on Linux.
+SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/en-us) trackers to the [SlimeVR server](https://docs.slimevr.dev/server/index.html). This can be used to replace the [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global) (and in-beta [VR Manager](https://store.steampowered.com/app/3060770/Shiftall_VR_Manager/)) software and even get the trackers working on Linux.
 
 ## Why would I use SlimeTora?
 
@@ -62,6 +62,12 @@ Check the table below for the connection modes supported:
 | Bluetooth Classic (COM)  | Y         |
 | GX6 Communication Dongle | Y         |
 | GX2 Communication Dongle | Y         |
+
+## Will ankle motion detection ever be added?
+
+Due to how the ankle motion detection feature works, it's very difficult to interpret the sensor data (which only gives one direction, up & down) to create virtual feet trackers on SlimeVR. It's been attempted many times to no avail and requires a lot of advanced math that I honestly don't know.
+
+If anyone would like to try to implement it themselves, you can always open a pull request [here](https://github.com/OCSYT/SlimeTora/pulls) - help is always appreciated.
 
 ## I found an issue/bug!
 

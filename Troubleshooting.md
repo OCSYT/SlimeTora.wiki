@@ -11,8 +11,8 @@
 - Are you using a supported set of HaritoraX trackers? (see [this](https://github.com/OCSYT/SlimeTora/wiki/FAQ) for the supported models)
 - Has the SlimeVR add-on for SteamVR been installed/enabled correctly (SteamVR settings > Manage Add-ons)?
 - Did you install SlimeVR server while SteamVR is closed/outside of VR?
-- Is HaritoraConfigurator closed?
-- Do the trackers connect successfully to HaritoraConfigurator?
+- Is HaritoraConfigurator/VR Manager closed?
+- Do the trackers connect successfully to HaritoraConfigurator/VR Manager?
 - (Bluetooth) Is your Bluetooth adapter on and supported?
   - Not all Bluetooth adapters can support the trackers due to missing features/being unable to handle six trackers (for HaritoraX Wireless)
   - Generally, Bluetooth `4.2`/`5.0` and above adapters should work with both models of trackers.
@@ -100,7 +100,7 @@ This could be for a multitude of reasons, most commonly an (electro)magnetically
 - (Bluetooth) Switching `FPS transfer rate` to `50 FPS`
 - (Bluetooth) Disable other Bluetooth adapters (e.g. disable built-in BT adapter if you have an external adapter)
 
-Another reason for this could be unfortunately well.. you! The human body reflects/blocks the 2.4GHz radio signals very well, so you may experience disconnections if the entire tracker is being obstructed by your own body. You can try to mitigate this by adjusting how your trackers are mounted on your body (remember to redo `Automatic mounting calibration` in SlimeVR)
+Another reason for this could be well.. you! The human body reflects/blocks the 2.4GHz radio signals very well, so you may experience disconnections if the entire tracker is being obstructed by your own body. You can try to mitigate this by adjusting how your trackers are mounted on your body (remember to redo `Automatic mounting calibration` in SlimeVR)
 
 ## My tracker settings aren't applying correctly!
 

@@ -6,8 +6,11 @@
 - Latest version of [SlimeTora](https://github.com/OCSYT/SlimeTora/releases)
 - Latest version of [SlimeVR server](https://docs.slimevr.dev/server/initial-setup.html)
   - **New to SlimeVR and SlimeVR server?** Read the SlimeVR basics wiki page [here](https://github.com/OCSYT/SlimeTora/wiki/SlimeVR).
-- Latest version of [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global)
+- Latest version of [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global) or [Shiftall VR Manager](https://store.steampowered.com/app/3060770/Shiftall_VR_Manager/)
   - The trackers must be paired/connected via the software at least once (and to make sure connections are working).
+  - This isn't necessary for people using Bluetooth on the `HaritoraX Wired` or `HaritoraX Wireless`.
+  - (**NOTE**) Since `v1.3.0`, `HaritoraX Wireless` users with the `GX(6/2)` dongles can now pair the trackers in-app, removing the need for the official software.
+    - **Treat it as a beta however. If something goes wrong, use the official software.**
 
 ## Linux-specific prerequisites
 
@@ -15,7 +18,7 @@
 
 Depending on how you are connecting your trackers, you will need to follow these steps to allow SlimeTora (more specifically, the backend `haritorax-interpreter`) to communicate with your trackers:
 
-### COM/Serial port
+### Bluetooth Classic (SPP)/COM/Serial port
 
 - Run `sudo usermod -a -G dialout $USER` in your terminal
 - Restart your computer
@@ -85,6 +88,8 @@ Depending on how you are connecting your trackers, you will need to follow these
 > It is highly recommended to make sure your trackers are paired/can be connected to HaritoraConfigurator/VR Manager before using the app to make it easier to troubleshoot if you experience issues.
 
 ## SlimeVR setup
+
+> On SlimeVR server `v0.13.0`, there is a bug where you may not be able to pass the "IMU calibration" screen. It will be fixed with `v0.13.1`.<br><br> Either skip the setup wizard (and set it up without the wizard) or downgrade to `v0.12.1` (not recommended).
 
 - Install and run [SlimeVR](../server/initial-setup.md) server, turn on your trackers, and press `Start connection` in SlimeTora.
 
