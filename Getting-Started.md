@@ -20,7 +20,10 @@ Depending on how you are connecting your trackers, you will need to follow these
 
 ### Bluetooth Classic (SPP)/COM/Serial port
 
-- Run `sudo usermod -a -G dialout $USER` in your terminal
+- Run the following commands in your terminal:
+  - `sudo usermod -a -G dialout $USER`
+  - `sudo usermod -a -G tty $USER`
+  - `sudo usermod -a -G uucp $USER` (for Arch-based distros)
 - Restart your computer
 
 ### Bluetooth (LE)
