@@ -10,7 +10,7 @@
   - The trackers must be paired/connected via the software at least once (and to make sure connections are working).
   - This isn't necessary for people using Bluetooth on the `HaritoraX Wired` or `HaritoraX Wireless`.
   - (**NOTE**) Since `v1.3.0`, `HaritoraX Wireless` users with the `GX(6/2)` dongles can now pair the trackers in-app, removing the need for the official software.
-    - **Treat it as a beta however. If something goes wrong, use the official software.**
+    - **Treat it as a beta however. If something goes wrong (or doesn't work), use the official software.**
 
 ## Linux-specific prerequisites
 
@@ -92,7 +92,7 @@ Depending on how you are connecting your trackers, you will need to follow these
 
 ## SlimeVR setup
 
-> On SlimeVR server `v0.13.0`, there is a bug where you may not be able to pass the "IMU calibration" screen. It will be fixed with `v0.13.1`.<br><br> Either skip the setup wizard (and set it up without the wizard) or downgrade to `v0.12.1` (not recommended).
+> On SlimeVR server `v0.13.0`, there is a bug where you may not be able to pass the "IMU calibration" screen. It has been fixed with `v0.13.1`, so please make sure to update to the latest version!
 
 - Install and run [SlimeVR](../server/initial-setup.md) server, turn on your trackers, and press `Start connection` in SlimeTora.
 

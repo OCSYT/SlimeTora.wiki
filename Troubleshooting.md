@@ -19,7 +19,8 @@
   - Some known working Bluetooth adapters include: `TP-Link UB500`, `TP-Link UB5A`, `ASUS USB-BT400`, `Plugable USB-BT4LE`, and `Intel AX201` (built-in)
     - Source: [HaritoraX Wireless online manual](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#bookmark=id.1qo806pr5y50)
 - (Bluetooth/HaritoraX Wireless) Are your trackers **not** paired to your PC?
-- (COM/HaritoraX Wired) Are your trackers paired via bluetooth to your PC?
+- (COM/HaritoraX Wired) Are your trackers paired via Bluetooth to your PC?
+- (HaritoraX Wired) Are your trackers **not** set to Bluetooth (Low Energy) mode?
 - (Bluetooth) Have you tried using 50 FPS mode?
 - (GX) Is the dongle properly connected?
 - (GX) Are the 2.4GHz channels that the dongle are listening on unique and/or not congested?
@@ -52,29 +53,23 @@ The most common fix for this is to open the `HaritoraConfigurator`/`VR Manager` 
 
 If you are using Bluetooth (Classic/LE), the trackers have a pretty large delay when you stop the connection on SlimeTora. This is especially noticeable when you restart the connection quickly as the trackers will have not fully disconnected yet. Make sure to wait at least 10 seconds before attempting a reconnection, or wait until the tracker LEDs indicate it has disconnected (slow blinking).
 
-## My legs (or other parts) are going backwards!
+## My legs (or other parts) are going the wrong way!
 
 Double check your tracker assignments and make sure you have done `Automatic mounting calibration` in SlimeVR server - you may want to attempt it multiple times if the first doesn't work, adjusting your pose (like bending down lower). Manual mounting calibration seems to be a bit finicky with the trackers and may need some messing with to get right.
 
-## My full body tracking is off!
+## My full body tracking is off / my trackers are not aligned to my body correctly!
 
-The most likely cause for this is an incorrect calibration - try to redo the calibration steps in SlimeVR to improve the results. The following video by ZRock35 is a great guide on how to get the best results for SlimeVR calibration: https://www.youtube.com/watch?v=SYqfQdVseF4
-
-By default, SlimeVR uses the `prediction` filtering setting to estimate where your trackers will be, so switching from it to `smoothing` or `no filtering` may also help with the trackers being out-of-place (unconfirmed).
+The most likely cause for this is an incorrect calibration - try to redo the calibration steps in SlimeVR to improve the results. The following video by [ZRock35](https://www.youtube.com/@ZRock35VR) is a great guide on how to get the best results for SlimeVR calibration: https://www.youtube.com/watch?v=SYqfQdVseF4
 
 If you are experiencing issues specifically with lower-body, it is still usually a calibration issue so as mentioned above, try to redo the calibration. You may also try disabling the knees in SlimeVR's settings under `SteamVR Trackers` to see if it helps (disable `Automatic tracker assignment` then disabling both knees). The knee trackers will still be used for the skeletal tracking in SlimeVR but not appear as extra trackers in SteamVR, which _may_ help with some tracking issues in your lower-body.
+
+You can also change settings in the game you are running (e.g. VRChat's IK settings like `Legacy calibration`) or mount the trackers into different positions. The SlimeVR documentation site also has a list of recommended settings to use for VRChat: https://docs.slimevr.dev/tools/vrchat-config.html
 
 ## "Automatic proportions" is disabled/trackers won't show up in SteamVR!
 
 Assuming of course you have your VR headset on at this stage, make sure the SlimeVR add-on in SteamVR has been installed/enabled correctly. You can check this by looking for `slimevr` in SteamVR settings > Manage Add-ons and enable if it disabled. If it is not installed correctly and isn't showing up, try reinstalling the SlimeVR server.
 
 You may also install the SlimeVR add-on manually by downloading the [latest release](https://github.com/SlimeVR/SlimeVR-OpenVR-Driver/releases/latest) of the driver, then copying the `slimevr` folder from the archive into `C:\Program Files (x86)\Steam\steamapps\common\SteamVR\drivers\` for Windows or `~/.steam/root/steamapps/common/SteamVR/drivers/` for Linux (create the `slimevr` directory if it doesn't exist).
-
-## My trackers are not aligned correctly to my body!
-
-Make sure you've done the `Body proportions calibration` correctly, either manually or automatically, and also make sure you have done `Automatic mounting calibration` (as manual mounting is quite finicky with these trackers). You can also change settings in the game you are running (e.g. VRChat's IK settings like `Legacy calibration`) or change the positions of the trackers physically.
-
-The SlimeVR documentation site also has a list of recommended settings to use for VRChat: https://docs.slimevr.dev/tools/vrchat-config.html
 
 ## I'm still experiencing a ton of drift with SlimeTora!
 
