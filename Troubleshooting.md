@@ -39,7 +39,9 @@
 
 If on the `HaritoraX Wired` or `HaritoraX Wireless` with any of the `GX(6/2)` dongles, make sure the correct COM ports have been selected (refer to [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)). Also, HaritoraConfigurator should be closed; both SlimeTora and HaritoraConfigurator should not be open at the same time as more than one app cannot communicate with a COM port at a time.
 
-If you are using the `HaritoraX Wireless` with any of the `GX(6/2)` dongles and you don't have all your trackers connected, you may experience a ~5 second delay before the program actually finds your trackers (instead of being instant) from `v1.2.0` and upwards. This is due to backend changes with `haritorax-interpreter`, it should eventually connect to your trackers however it may or may not be buggy. It is highly recommended you turn on all your trackers before starting a connection - this logic will be redone at some point to prevent this.
+**(v1.3.1 and below)** If you are using the `HaritoraX Wireless` with any of the `GX(6/2)` dongles and you don't have all your trackers connected, you may experience a ~5 second delay before the program actually finds your trackers (instead of being instant) from `v1.2.0` and upwards. This is due to backend changes with `haritorax-interpreter`, it should eventually connect to your trackers however it may or may not be buggy. It is highly recommended you turn on all your trackers before starting a connection - this logic will be redone at some point to prevent this.
+
+**(v1.4.0 and above)** The logic for finding trackers with `HaritoraX Wireless` and the `GX(6/2)` dongles was redone and you shouldn't experience a delay anymore. If you still have issues, something is preventing the trackers from being discovered. Read on!
 
 > For more troubleshooting measures, refer to the instructions right below this troubleshooting question (`Some of my trackers aren't connecting to SlimeTora!`).
 
