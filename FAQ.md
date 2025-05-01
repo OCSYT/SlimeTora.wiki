@@ -4,7 +4,7 @@ SlimeTora is a program that connects the [HaritoraX](https://shop.shiftall.net/e
 
 ## Why would I use SlimeTora?
 
-> TL;DR more accurate tracking, more settings, per-tracker settings, use additional trackers with SlimeVR server, and Linux!
+> TL;DR more accurate tracking, more settings, per-tracker settings, use additional trackers with SlimeVR server, and Linux/MacOS!
 
 There are few reasons this program exists and why you may consider using it, here are a few of the main ones:<br>
 
