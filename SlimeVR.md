@@ -1,3 +1,5 @@
+# SlimeVR introduction
+
 ## This page is still WIP and may be incomplete!
 
 ## SlimeVR basics

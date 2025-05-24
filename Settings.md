@@ -1,3 +1,5 @@
+# Settings
+
 Here are the explanations of each setting available in SlimeTora, along with recommendations of what to do with them.
 
 - `Setting name` - `Available options`

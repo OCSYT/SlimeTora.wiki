@@ -1,3 +1,5 @@
+# Getting started
+
 ## Prerequisites
 
 - A PC and VR headset capable of running/streaming SteamVR (Windows/Linux)
@@ -9,7 +11,7 @@
 - Latest version of [HaritoraConfigurator](https://shop.shiftall.net/en-us/products/haritoraconfigurator-global) or [Shiftall VR Manager](https://store.steampowered.com/app/3060770/Shiftall_VR_Manager/)
   - The trackers must be paired/connected via the software at least once (and to make sure connections are working).
   - This isn't necessary for people using Bluetooth on the `HaritoraX Wired` or `HaritoraX Wireless`.
-  - (**NOTE**) Since `v1.3.0`, `HaritoraX Wireless` users with the `GX(6/2)` dongles can now pair the trackers in-app, removing the need for the official software.
+  - (**NOTE**) Since `v1.3.0`, `HaritoraX Wireless/2` users with the `GX(6/2)` dongles can now pair the trackers in-app, removing the need for the official software.
     - **Treat it as a beta however. If something goes wrong (or doesn't work), use the official software.**
 
 ## Linux-specific prerequisites
@@ -20,6 +22,8 @@ Depending on how you are connecting your trackers, you will need to follow these
 
 ### Bluetooth Classic (SPP)/COM/Serial port
 
+> This applies to you if you have the `HaritoraX Wired (1.0/1.1/1.1b)` or `GX(6/2)` dongles
+
 - Run the following commands in your terminal:
   - `sudo usermod -a -G dialout $USER`
   - `sudo usermod -a -G tty $USER`
@@ -28,12 +32,12 @@ Depending on how you are connecting your trackers, you will need to follow these
 
 ### Bluetooth (LE)
 
-> See https://github.com/chrvadala/node-ble/tree/main?tab=readme-ov-file#provide-permissions for more info
+> This applies to you if you have the `HaritoraX Wireless/2` trackers.
 
 - Create a new dbus rule (e.g. `/etc/dbus-1/system.d/node-ble.conf`)
 - Insert the following as the contents, changing `%userid%` with your user
 
-```
+```xml
 <!DOCTYPE busconfig PUBLIC "-//freedesktop//DTD D-BUS Bus Configuration 1.0//EN"
   "http://www.freedesktop.org/standards/dbus/1.0/busconfig.dtd">
 <busconfig>
@@ -50,19 +54,29 @@ Depending on how you are connecting your trackers, you will need to follow these
 
 - Restart your computer
 
+> See <https://github.com/chrvadala/node-ble/tree/main?tab=readme-ov-file#provide-permissions> for more info
+
 ## SlimeTora setup
 
 - Download the latest release of SlimeTora in the [releases](https://github.com/OCSYT/SlimeTora/releases) tab.
+  - `win32` is for Windows, `darwin` is for MacOS, and `linux` is for.. Linux.
+  - There will also be two different releases for each OS, `x64` or `arm`.
+  - `x64` is for Intel/AMD processors, whereas `arm` is for processors like Apple's `M` series or Qualcomm.
 - Extract the zip archive into its own folder and run the program (`SlimeTora[.exe]`).
   - On Linux, make sure to mark the binary as executable: `chmod +x ./SlimeTora`
-- The "onboarding" screen will appear. Choose how you want to set up SlimeTora, automatic or manual.
-  - Automatic setup is recommended and will guide you through the setup process in-app. You may skip the following instructions and focus on the app's instructions instead.
-  - If you would like to set it up manually (or automatic setup does not work for whatever reason), read on to `Manual setup`.
+  - On MacOS Big Sur (11) and higher, you need to whitelist the app: `xattr -d com.apple.quarantine /Applications/SlimeTora.app`
+    - This is due to the SlimeTora builds not being signed which of course.. costs money for me.
+    - Thanks Apple!
+- The "onboarding" screen will appear. Choose how you want to set up SlimeTora, guided or manual (skip).
+  - Guided setup is recommended and will guide you through the setup process in-app. You may skip the following instructions and focus on the app's instructions instead.
+    - In guided setup, you can choose to answer a "questionnaire" about your setup, or try the "auto-detection" feature.
+    - Generally it is recommended to answer the questions instead of use auto-detection, as it may be pretty buggy (especially known issue where it does not work with the `HaritoraX Wired` trackers)
+  - If you would like to set it up manually, read on to `Manual setup`.
 
 ### Automatic setup
 
 - Press "Automatic setup" and follow the instructions that follow in the app
-  ![Automatic setup explanation in onboarding process](./images/onboarding_automatic_setup.png)
+  ![Automatic setup explanation in onboarding process](./images/onboarding_guided_setup.png)
 
 ### Manual setup
 
@@ -77,7 +91,7 @@ Depending on how you are connecting your trackers, you will need to follow these
       ![Connection mode setting](./images/program_settings_connection_mode.png)
   - (`COM`/`HaritoraX 1.1b/1.1/1.0`) Select the COM port your bluetooth adapter has assigned the trackers to.
     - The port for the `HaritoraX 1.1b/1.1/1.0` (wired) trackers can be found in HaritoraConfigurator's "communication settings".
-  - (`COM`/`GX(6/2)`/`HaritoraX Wireless`) Select up to 4 COM ports that your trackers are on (3 if only using GX6, 4 if using GX6+GX2).
+  - (`COM`/`GX(6/2)`/`HaritoraX Wireless/2`) Select up to 4 COM ports that your trackers are on (3 if only using GX6, 4 if using GX6+GX2).
     - Usually, this is the first four (consecutive) available ports. Some COM ports (e.g. `COM1`) are usually already used by other devices like your motherboard, so the ports are likely `COM2`, `COM3`, `COM4` (and `COM5` for GX2).
     - Check `Device Manager` to see what ports are being used by the trackers as `USB Serial Device`s.
       ![Image of Device Manager under the ports category](https://raw.githubusercontent.com/OCSYT/SlimeTora/main/docs/comports.png)
@@ -109,7 +123,7 @@ Depending on how you are connecting your trackers, you will need to follow these
 - If this isn't your first time (or skipped initial setup):
   - Accept all popups that mention a "new tracker" was detected (these are your trackers!)
   - Assign the trackers to your body (shake to identify the trackers, or physically double tap them) in `Tracker Assignment`.
-  - Perform an `Automatic Mounting` calibration or a `mounting reset` (you should be in the ski pose).
+  - Perform an `Automatic Mounting` calibration or a `Full reset` (standing pose), then a `Mounting reset` (ski pose).
 - Check out the rest of SlimeVR and its settings, and you're done!
 
 > Note that SlimeVR's resets differ to HaritoraConfigurator's and has three different resets (yaw/full/mounting) which are used for different reasons. **Please** check the [SlimeVR Basics](https://github.com/OCSYT/SlimeTora/wiki/SlimeVR) page in this wiki for more information, specifically the `Resets & calibration` section.

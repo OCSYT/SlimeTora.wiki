@@ -1,3 +1,5 @@
+# Troubleshooting
+
 ## Discord servers (for support)
 
 - [JovannMC's Community](https://discord.gg/XdfnKD9QVM) (main support server)
@@ -18,26 +20,26 @@
   - Generally, Bluetooth `4.2`/`5.0` and above adapters should work with both models of trackers.
   - Some known working Bluetooth adapters include: `TP-Link UB500`, `TP-Link UB5A`, `ASUS USB-BT400`, `Plugable USB-BT4LE`, and `Intel AX201` (built-in)
     - Source: [HaritoraX Wireless online manual](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#bookmark=id.1qo806pr5y50)
-- (Bluetooth/HaritoraX Wireless) Are your trackers **not** paired to your PC?
-- (COM/HaritoraX Wired) Are your trackers paired via Bluetooth to your PC?
+- (Bluetooth, HaritoraX Wireless/2) Are your trackers **not** paired to your PC?
+- (COM/Serial, HaritoraX Wired) Are your trackers paired via Bluetooth to your PC?
 - (HaritoraX Wired) Are your trackers **not** set to Bluetooth (Low Energy) mode?
 - (Bluetooth) Have you tried using 50 FPS mode?
-- (GX) Is the dongle properly connected?
-- (GX) Are the 2.4GHz channels that the dongle are listening on unique and/or not congested?
+- (GX6/2) Is the dongle properly connected?
+- (GX6/2) Are the 2.4GHz channels that the dongle are listening on unique and/or not congested?
   - The channels being used by the dongle can be found in HaritoraConfigurator's "Communication Settings" tab at the bottom.
     ![GX6 and GX2 channels on HaritoraConfigurator](./images/haritoraconfigurator_gx_channels.png)
 - Have you done `Automatic mounting calibration` instead of manual in SlimeVR server?
   - You may need to do it multiple times if the first doesn't detect the mounting position correctly.
   - If nothing else, you can always use the manual calibration but may be quite finicky.
 - Are your trackers on the correct connection mode?
-  - On `HaritoraX Wireless`, it can be in either `Bluetooth (LE)` or `GX(6/2)` dongle mode. Make sure the trackers are in the correct connection mode, referring to the dongle manual [here](https://manual.shiftall.net/en/haritorax-w-dongle).
+  - On `HaritoraX Wireless/2`, it can be in either `Bluetooth (LE)` or `GX(6/2)` dongle mode. Make sure the trackers are in the correct connection mode, referring to the dongle manual [here](https://manual.shiftall.net/en/haritorax-w-dongle).
   - With the `HaritoraX Wired`, the trackers can be in `Bluetooth (Classic)` (aka "Bluetooth SPP") or `Bluetooth (LE)`. Make sure you are not using `Bluetooth (LE)` (aka "Bluetooth Low Energy") in HaritoraConfigurator, which is used for mobile versions of HaritoraConfigurator.
 
 > Check out Shiftall's FAQ for some more info, specifically for the trackers, [here](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.haapch).
 
 ## I'm stuck on "searching" forever!
 
-If on the `HaritoraX Wired` or `HaritoraX Wireless` with any of the `GX(6/2)` dongles, make sure the correct COM ports have been selected (refer to [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)). Also, HaritoraConfigurator should be closed; both SlimeTora and HaritoraConfigurator should not be open at the same time as more than one app cannot communicate with a COM port at a time.
+If on the `HaritoraX Wired`, or the `HaritoraX Wireless/2` with any of the `GX(6/2)` dongles, make sure the correct serial ports have been selected (refer to [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)). Also, the official software should be closed; both SlimeTora and the official software (HaritoraConfigurator/VR Manager) should not be open at the same time as more than one app cannot communicate with a serial port at a time.
 
 **(v1.3.1 and below)** If you are using the `HaritoraX Wireless` with any of the `GX(6/2)` dongles and you don't have all your trackers connected, you may experience a ~5 second delay before the program actually finds your trackers (instead of being instant) from `v1.2.0` and upwards. This is due to backend changes with `haritorax-interpreter`, it should eventually connect to your trackers however it may or may not be buggy. It is highly recommended you turn on all your trackers before starting a connection - this logic will be redone at some point to prevent this.
 
@@ -61,11 +63,11 @@ Double check your tracker assignments and make sure you have done `Automatic mou
 
 ## My full body tracking is off / my trackers are not aligned to my body correctly!
 
-The most likely cause for this is an incorrect calibration - try to redo the calibration steps in SlimeVR to improve the results. The following video by [ZRock35](https://www.youtube.com/@ZRock35VR) is a great guide on how to get the best results for SlimeVR calibration: https://www.youtube.com/watch?v=SYqfQdVseF4
+The most likely cause for this is an incorrect calibration - try to redo the calibration steps in SlimeVR to improve the results. The following video by [ZRock35](https://www.youtube.com/@ZRock35VR) is a great guide on how to get the best results for SlimeVR calibration: <https://www.youtube.com/watch?v=SYqfQdVseF4>
 
 If you are experiencing issues specifically with lower-body, it is still usually a calibration issue so as mentioned above, try to redo the calibration. You may also try disabling the knees in SlimeVR's settings under `SteamVR Trackers` to see if it helps (disable `Automatic tracker assignment` then disabling both knees). The knee trackers will still be used for the skeletal tracking in SlimeVR but not appear as extra trackers in SteamVR, which _may_ help with some tracking issues in your lower-body.
 
-You can also change settings in the game you are running (e.g. VRChat's IK settings like `Legacy calibration`) or mount the trackers into different positions. The SlimeVR documentation site also has a list of recommended settings to use for VRChat: https://docs.slimevr.dev/tools/vrchat-config.html
+You can also change settings in the game you are running (e.g. VRChat's IK settings like `Legacy calibration`) or mount the trackers into different positions. The SlimeVR documentation site also has a list of recommended settings to use for VRChat: <https://docs.slimevr.dev/tools/vrchat-config.html>
 
 ## "Automatic proportions" is disabled/trackers won't show up in SteamVR!
 
@@ -93,7 +95,7 @@ This could be for a multitude of reasons, most commonly an (electro)magnetically
 - Moving large metal objects away from you
 - Turning off unnecessary devices in the room
 - Buy and use the GX(6/2) dongles instead
-- (GX) Changing the 2.4GHz channels the dongle is listening to in HaritoraConfigurator
+- (GX6/2) Changing the 2.4GHz channels the dongle is listening to in HaritoraConfigurator
 - (Bluetooth) Switching `FPS transfer rate` to `50 FPS`
 - (Bluetooth) Disable other Bluetooth adapters (e.g. disable built-in BT adapter if you have an external adapter)
 
