@@ -37,6 +37,12 @@
 
 > Check out Shiftall's FAQ for some more info, specifically for the trackers, [here](https://docs.google.com/document/d/1PUNbojdDjchC4zC4RdDscfgMYAm3SFF4gDJjK28cE1c/edit#heading=h.haapch).
 
+## I cannot launch SlimeTora on Linux since v1.5.0!
+
+Due to an upstream issue caused by [Electron v36](https://github.com/electron/electron/issues/46538), SlimeTora may not launch correctly on **Linux**. Running SlimeTora in the terminal results in exiting with the error `GTK 2/3 symbols detected. Using GTK2/3 and GTK 4 in the same process is not supported`.
+
+Launch SlimeTora with the command line option `--gtk-version=3` to resolve this.
+
 ## I'm stuck on "searching" forever!
 
 If on the `HaritoraX Wired`, or the `HaritoraX Wireless/2` with any of the `GX(6/2)` dongles, make sure the correct serial ports have been selected (refer to [this](https://github.com/OCSYT/SlimeTora/wiki/Getting-Started)). Also, the official software should be closed; both SlimeTora and the official software (HaritoraConfigurator/VR Manager) should not be open at the same time as more than one app cannot communicate with a serial port at a time.
